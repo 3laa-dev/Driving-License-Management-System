@@ -2,6 +2,7 @@
 using DVLD.Applications.ManageLocalDrivinigLicseneApplication;
 using DVLD.Applications.NewApplication;
 using DVLD.Auth;
+using DVLD.Driving_Licenses;
 using DVLD.TestTypes;
 using DVLD.Users;
 using DVLDBusinessLayer;
@@ -98,6 +99,11 @@ namespace DVLD
         private void localDrivingLicesnseApplicationsToolStripMenuItem_Click(object sender, EventArgs e)
         {
             new frmManageLocalDrivingLiceseApplications().ShowDialog();
+        }
+
+        private void driversToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            new frmDrivers().ShowDialog();
         }
     }
 }

@@ -59,7 +59,7 @@ namespace DVLD.TestAppointments.Street
 
                 if (app.Save())
                 {
-                    frmSchedualWrittenTestcs frm = new frmSchedualWrittenTestcs(_application, app);
+                    frmSchedualStreetTest frm = new frmSchedualStreetTest(_application, app);
                     frm.refreshHandler += refresh;
                     frm.ShowDialog();
                 }
@@ -73,7 +73,7 @@ namespace DVLD.TestAppointments.Street
             else
             {
 
-                frmSchedualWrittenTestcs frm = new frmSchedualWrittenTestcs(_application);
+                frmSchedualStreetTest frm = new frmSchedualStreetTest(_application);
                 frm.refreshHandler += refresh;
                 frm.ShowDialog();
 

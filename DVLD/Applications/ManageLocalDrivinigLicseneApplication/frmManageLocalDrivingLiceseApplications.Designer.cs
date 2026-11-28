@@ -45,6 +45,8 @@
             this.schedualStreetTestToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.countOfRecords = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
+            this.toolStripMenuItem1 = new System.Windows.Forms.ToolStripSeparator();
+            this.issueDrivingLicenseToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.contextMenuStrip1.SuspendLayout();
@@ -129,16 +131,18 @@
             this.contextMenuStrip1.ImageScalingSize = new System.Drawing.Size(20, 20);
             this.contextMenuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.cancelToolStripMenuItem,
-            this.schedualToolStripMenuItem});
+            this.schedualToolStripMenuItem,
+            this.toolStripMenuItem1,
+            this.issueDrivingLicenseToolStripMenuItem});
             this.contextMenuStrip1.Name = "contextMenuStrip1";
-            this.contextMenuStrip1.Size = new System.Drawing.Size(215, 84);
+            this.contextMenuStrip1.Size = new System.Drawing.Size(219, 116);
             this.contextMenuStrip1.Opening += new System.ComponentModel.CancelEventHandler(this.contextMenuStrip1_Opening);
             // 
             // cancelToolStripMenuItem
             // 
             this.cancelToolStripMenuItem.Image = ((System.Drawing.Image)(resources.GetObject("cancelToolStripMenuItem.Image")));
             this.cancelToolStripMenuItem.Name = "cancelToolStripMenuItem";
-            this.cancelToolStripMenuItem.Size = new System.Drawing.Size(214, 26);
+            this.cancelToolStripMenuItem.Size = new System.Drawing.Size(218, 26);
             this.cancelToolStripMenuItem.Text = "Cancel";
             this.cancelToolStripMenuItem.Click += new System.EventHandler(this.cancelToolStripMenuItem_Click);
             // 
@@ -150,7 +154,7 @@
             this.schedualStreetTestToolStripMenuItem});
             this.schedualToolStripMenuItem.Image = ((System.Drawing.Image)(resources.GetObject("schedualToolStripMenuItem.Image")));
             this.schedualToolStripMenuItem.Name = "schedualToolStripMenuItem";
-            this.schedualToolStripMenuItem.Size = new System.Drawing.Size(214, 26);
+            this.schedualToolStripMenuItem.Size = new System.Drawing.Size(218, 26);
             this.schedualToolStripMenuItem.Text = "Schedual Tests";
             this.schedualToolStripMenuItem.Click += new System.EventHandler(this.schedualToolStripMenuItem_Click);
             // 
@@ -198,6 +202,18 @@
             this.label3.TabIndex = 28;
             this.label3.Text = "#Recors:";
             // 
+            // toolStripMenuItem1
+            // 
+            this.toolStripMenuItem1.Name = "toolStripMenuItem1";
+            this.toolStripMenuItem1.Size = new System.Drawing.Size(215, 6);
+            // 
+            // issueDrivingLicenseToolStripMenuItem
+            // 
+            this.issueDrivingLicenseToolStripMenuItem.Name = "issueDrivingLicenseToolStripMenuItem";
+            this.issueDrivingLicenseToolStripMenuItem.Size = new System.Drawing.Size(218, 26);
+            this.issueDrivingLicenseToolStripMenuItem.Text = "Issue Driving License";
+            this.issueDrivingLicenseToolStripMenuItem.Click += new System.EventHandler(this.issueDrivingLicenseToolStripMenuItem_Click);
+            // 
             // frmManageLocalDrivingLiceseApplications
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 16F);
@@ -239,5 +255,7 @@
         private System.Windows.Forms.ToolStripMenuItem sechedualVisionTestToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem schedualWritenTestToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem schedualStreetTestToolStripMenuItem;
+        private System.Windows.Forms.ToolStripSeparator toolStripMenuItem1;
+        private System.Windows.Forms.ToolStripMenuItem issueDrivingLicenseToolStripMenuItem;
     }
 }

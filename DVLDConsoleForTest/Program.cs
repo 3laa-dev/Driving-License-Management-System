@@ -149,8 +149,33 @@ namespace DVLDConsoleForTest
             //    );
             //}
 
-            clsLocalDrivingLicenseApplication app = clsLocalDrivingLicenseApplication.Find(21);
+            //clsDriver driver = new clsDriver();
+            //driver.PersonID = 3;
+            //driver.CreatedByUserID = 1;
 
+
+            //if (driver.Save())
+            //{
+            //    Console.WriteLine("Created Successfully");
+            //}
+            //else
+            //{
+            //    Console.WriteLine("Creat fieled");
+            //};
+
+            //clsDriver x = clsDriver.FindById(5);
+            //Console.WriteLine(x.PersonID);
+            //Person y = Person.Find(3);
+            //Console.WriteLine(y.FullName);
+
+            //DataTable dt = clsDriver.GetAllDrivers();
+            //foreach (DataRow dr in dt.Rows)
+            //{
+            //    Console.WriteLine(dr["CreatedDate"]);
+            //}
+
+            
+            
             Console.ReadKey();
         }
     }

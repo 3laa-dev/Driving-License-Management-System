@@ -1,4 +1,5 @@
-﻿using DVLD.TestAppointments.Street;
+﻿using DVLD.Driving_Licenses;
+using DVLD.TestAppointments.Street;
 using DVLD.TestAppointments.Written;
 using DVLD.Tests;
 using DVLDBusinessLayer;
@@ -128,6 +129,15 @@ namespace DVLD.Applications.ManageLocalDrivinigLicseneApplication
         private void schedualToolStripMenuItem_Click(object sender, EventArgs e)
         {
 
+        }
+
+        private void issueDrivingLicenseToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            int id = Convert.ToInt32(dataGridView1.CurrentRow.Cells["LocalDrivingLicenseApplicationID"].Value.ToString());
+            clsLocalDrivingLicenseApplication app = clsLocalDrivingLicenseApplication.Find(id);
+            frmIssueDriverLicenseForTheFirstTime frm = new frmIssueDriverLicenseForTheFirstTime(app);
+
+            frm.ShowDialog();
         }
     }
 }

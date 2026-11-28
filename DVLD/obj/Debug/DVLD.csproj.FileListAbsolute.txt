@@ -77,3 +77,5 @@ C:\Users\alaa\source\repos\DVLD_Project\DVLD\obj\Debug\DVLD.TestAppointments.Str
 C:\Users\alaa\source\repos\DVLD_Project\DVLD\obj\Debug\DVLD.TestAppointments.Street.frmStreetTestAppointment.resources
 C:\Users\alaa\source\repos\DVLD_Project\DVLD\obj\Debug\DVLD.Tests.frmTakeStreetTest.resources
 C:\Users\alaa\source\repos\DVLD_Project\DVLD\obj\Debug\DVLD.TestAppointments.Street.frmEditStreetTest.resources
+C:\Users\alaa\source\repos\DVLD_Project\DVLD\obj\Debug\DVLD.Driving_Licenses.frmIssueDriverLicenseForTheFirstTime.resources
+C:\Users\alaa\source\repos\DVLD_Project\DVLD\obj\Debug\DVLD.Driving_Licenses.frmDrivers.resources
