@@ -61,6 +61,7 @@ namespace DVLDDataAccessLayer
             return id;
         }
 
+       
         public static bool IsPersonRegisteredForLocalDrivingLicenseApplication(int PersonID , int LicenseClassID) { 
             SqlConnection conn = new SqlConnection(DatabaseSettings.ConnectionString);
 

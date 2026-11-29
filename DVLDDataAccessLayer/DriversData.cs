@@ -13,11 +13,14 @@ namespace DVLDDataAccessLayer
         public static DataTable GetAllDrivers() {
             using (SqlConnection conn = new SqlConnection(DatabaseSettings.ConnectionString))
             {
-                string query = $@"SELECT Drivers.DriverID ,Drivers.PersonID  ,People.NationalNo ,
-                                    People.FirstName + People.LastName AS FullName ,Drivers.CreatedDate , 1 AS ActiveLicenses
+                string query = $@"SELECT Drivers.DriverID ,Drivers.PersonID  ,People.NationalNo ,People.FirstName +' '+ People.LastName AS FullName ,Drivers.CreatedDate ,
+                                    COUNT(CASE WHEN Licenses.isActive = 1 THEN 1 END) AS ActiveLicenses
                                     FROM Drivers 
                                     INNER JOIN People 
-                                    ON People.PersonID = Drivers.PersonID";
+                                    ON People.PersonID = Drivers.PersonID
+                                    RIGHT JOIN Licenses 
+                                    ON Licenses.DriverID = Drivers.DriverID
+                                    GROUP BY  Drivers.DriverID ,Drivers.PersonID  ,People.NationalNo ,People.FirstName +' '+People.LastName ,Drivers.CreatedDate";
                 
                 using (SqlCommand command = new SqlCommand(query , conn)) {
                     try

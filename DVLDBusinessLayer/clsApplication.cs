@@ -59,7 +59,7 @@ namespace DVLDBusinessLayer
             return ApplicationsData.CancelApplication(applicationID);
         }
 
-        private bool _UpdateApplication() {
+        protected bool _UpdateApplication() {
             return ApplicationsData.UpdateApplication(
             this.ApplicationID,
             this.ApplicationPersonID,
@@ -71,7 +71,7 @@ namespace DVLDBusinessLayer
             this.PaidFees);
         }
 
-        private bool _CreateApplication() {
+          bool _CreateApplication() {
             this.ApplicationID =
                  ApplicationsData.CreateApplication(
                        this.ApplicationPersonID,
@@ -96,7 +96,7 @@ namespace DVLDBusinessLayer
                     }
                     return false;
                 case enMode.Update:
-                    return false;
+                    return _UpdateApplication();
                 default:
                     return false;
             }

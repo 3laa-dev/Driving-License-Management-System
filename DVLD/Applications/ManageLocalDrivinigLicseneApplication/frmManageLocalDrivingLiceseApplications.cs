@@ -136,7 +136,7 @@ namespace DVLD.Applications.ManageLocalDrivinigLicseneApplication
             int id = Convert.ToInt32(dataGridView1.CurrentRow.Cells["LocalDrivingLicenseApplicationID"].Value.ToString());
             clsLocalDrivingLicenseApplication app = clsLocalDrivingLicenseApplication.Find(id);
             frmIssueDriverLicenseForTheFirstTime frm = new frmIssueDriverLicenseForTheFirstTime(app);
-
+            frm.refresh1 += () => { frmManageLocalDrivingLiceseApplications_Load(null , null); };
             frm.ShowDialog();
         }
     }

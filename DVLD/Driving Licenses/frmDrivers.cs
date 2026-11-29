@@ -20,7 +20,13 @@ namespace DVLD.Driving_Licenses
 
         private void frmDrivers_Load(object sender, EventArgs e)
         {
-           dataGridView1.DataSource = clsDriver.GetAllDrivers(); 
+           dataGridView1.DataSource = clsDriver.GetAllDrivers();
+            updadateCountOfRecord();
+        }
+
+        private void updadateCountOfRecord()
+        {
+            countOfRecords.Text = (dataGridView1.RowCount).ToString();
         }
     }
 }

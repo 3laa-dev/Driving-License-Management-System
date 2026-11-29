@@ -14,7 +14,9 @@ namespace DVLD.Driving_Licenses
 {
     public partial class frmIssueDriverLicenseForTheFirstTime : Form
     {
+        public delegate void RefreshHandler();
         clsLocalDrivingLicenseApplication _application;
+        public event RefreshHandler refresh1; 
         public frmIssueDriverLicenseForTheFirstTime(clsLocalDrivingLicenseApplication application)
         {
             InitializeComponent();
@@ -58,8 +60,13 @@ namespace DVLD.Driving_Licenses
             license.LicenseClassID = lClass.LicenseClassID;
             license.CreatedByUserID = clsGlobal.CurrentUser.UserID;
 
-            if (license.Save()){
+            if (license.Save() ){
                 MessageBox.Show("License Issue Successfully");
+                _application.ApplicationStatus = 1;
+                if (!_application.Save())
+                {
+                    MessageBox.Show("Application Complete Feiled");
+                }
             }
             else {
                 MessageBox.Show("License Issue Fieled");
@@ -68,6 +75,7 @@ namespace DVLD.Driving_Licenses
 
         private void button2_Click(object sender, EventArgs e)
         {
+            refresh1?.Invoke();
             this.Close();
         }
     }

@@ -72,6 +72,9 @@ namespace DVLDBusinessLayer
             
         }
 
+        bool _UpdateLocalDrivingLicenseApplication() {
+            return _UpdateApplication();
+        }
 
         public override bool Save()
         {
@@ -88,7 +91,7 @@ namespace DVLDBusinessLayer
                         return false;
                     }
                 case enMode.Update:
-                    return false;
+                    return _UpdateApplication();
                 default:
                     return false;
             }

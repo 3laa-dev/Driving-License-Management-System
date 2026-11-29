@@ -3,47 +3,32 @@
   "WorkspaceRootPath": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\testappointments\\street\\frmstreettestappointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:testappointments\\street\\frmstreettestappointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\testappointments\\street\\frmstreettestappointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:testappointments\\street\\frmstreettestappointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\testappointments\\written\\frmschedualwrittentestcs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:testappointments\\written\\frmschedualwrittentestcs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\testappointments\\street\\frmschedualstreettest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:testappointments\\street\\frmschedualstreettest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\testappointments\\written\\frmwrittentestappointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:testappointments\\written\\frmwrittentestappointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\testappointments\\written\\frmwrittentestappointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:testappointments\\written\\frmwrittentestappointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{095773CD-7B64-4E0C-A033-9217578A167B}|..\\DVLDDataAccessLayer\\DVLDDataAccessLayer.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvlddataaccesslayer\\driversdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\applications\\managelocaldriviniglicseneapplication\\frmmanagelocaldrivingliceseapplications.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:applications\\managelocaldriviniglicseneapplication\\frmmanagelocaldrivingliceseapplications.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{095773CD-7B64-4E0C-A033-9217578A167B}|..\\DVLDDataAccessLayer\\DVLDDataAccessLayer.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvlddataaccesslayer\\userdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\home\\frmhomepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:home\\frmhomepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{88CEB1E4-11BA-4B70-83EE-064EE7E1E6AB}|..\\DVLDBusinessLayer\\DVLDBusinessLayer.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvldbusinesslayer\\clsdriver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\home\\frmhomepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:home\\frmhomepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\people\\frmpeople.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:people\\frmpeople.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\driving licenses\\frmissuedriverlicenseforthefirsttime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:driving licenses\\frmissuedriverlicenseforthefirsttime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\people\\frmpeople.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:people\\frmpeople.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\driving licenses\\frmdrivers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:driving licenses\\frmdrivers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88CEB1E4-11BA-4B70-83EE-064EE7E1E6AB}|..\\DVLDBusinessLayer\\DVLDBusinessLayer.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvldbusinesslayer\\clslocaldrivinglicenseapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\driving licenses\\frmissuedriverlicenseforthefirsttime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:driving licenses\\frmissuedriverlicenseforthefirsttime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\applications\\managelocaldriviniglicseneapplication\\frmmanagelocaldrivingliceseapplications.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
@@ -54,24 +39,17 @@
       "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:driving licenses\\frmdrivers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\driving licenses\\frmdrivers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:driving licenses\\frmdrivers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\applications\\managelocaldriviniglicseneapplication\\frmmanagelocaldrivingliceseapplications.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:applications\\managelocaldriviniglicseneapplication\\frmmanagelocaldrivingliceseapplications.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\driving licenses\\frmissuedriverlicenseforthefirsttime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:driving licenses\\frmissuedriverlicenseforthefirsttime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{095773CD-7B64-4E0C-A033-9217578A167B}|..\\DVLDDataAccessLayer\\DVLDDataAccessLayer.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvlddataaccesslayer\\applicationsdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{095773CD-7B64-4E0C-A033-9217578A167B}|..\\DVLDDataAccessLayer\\DVLDDataAccessLayer.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvlddataaccesslayer\\licensesdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{88CEB1E4-11BA-4B70-83EE-064EE7E1E6AB}|..\\DVLDBusinessLayer\\DVLDBusinessLayer.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvldbusinesslayer\\clsapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{88CEB1E4-11BA-4B70-83EE-064EE7E1E6AB}|..\\DVLDBusinessLayer\\DVLDBusinessLayer.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvldbusinesslayer\\clsdriver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{88CEB1E4-11BA-4B70-83EE-064EE7E1E6AB}|..\\DVLDBusinessLayer\\DVLDBusinessLayer.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvldbusinesslayer\\clslicense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{50A3DB85-FBFF-41B2-B598-05A18881A6BC}|..\\DVLDConsoleForTest\\DVLDConsoleForTest.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvldconsolefortest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{095773CD-7B64-4E0C-A033-9217578A167B}|..\\DVLDDataAccessLayer\\DVLDDataAccessLayer.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvlddataaccesslayer\\localdrivinglicenseapplicationsdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -81,7 +59,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -97,243 +75,182 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "frmStreetTestAppointment.cs",
-              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\TestAppointments\\Street\\frmStreetTestAppointment.cs",
-              "RelativeDocumentMoniker": "TestAppointments\\Street\\frmStreetTestAppointment.cs",
-              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\TestAppointments\\Street\\frmStreetTestAppointment.cs*",
-              "RelativeToolTip": "TestAppointments\\Street\\frmStreetTestAppointment.cs*",
-              "ViewState": "AgIAAD8AAAAAAAAAAAAwwEsAAABFAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "UserData.cs",
+              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLDDataAccessLayer\\UserData.cs",
+              "RelativeDocumentMoniker": "..\\DVLDDataAccessLayer\\UserData.cs",
+              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLDDataAccessLayer\\UserData.cs",
+              "RelativeToolTip": "..\\DVLDDataAccessLayer\\UserData.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABYAAABPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T18:15:36.082Z",
+              "WhenOpened": "2026-11-29T01:50:52.147Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "frmStreetTestAppointment.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\TestAppointments\\Street\\frmStreetTestAppointment.cs",
-              "RelativeDocumentMoniker": "TestAppointments\\Street\\frmStreetTestAppointment.cs",
-              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\TestAppointments\\Street\\frmStreetTestAppointment.cs [Design]*",
-              "RelativeToolTip": "TestAppointments\\Street\\frmStreetTestAppointment.cs [Design]*",
+              "DocumentIndex": 0,
+              "Title": "DriversData.cs",
+              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLDDataAccessLayer\\DriversData.cs",
+              "RelativeDocumentMoniker": "..\\DVLDDataAccessLayer\\DriversData.cs",
+              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLDDataAccessLayer\\DriversData.cs",
+              "RelativeToolTip": "..\\DVLDDataAccessLayer\\DriversData.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBYAAACgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T18:15:34.726Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "frmSchedualStreetTest.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\TestAppointments\\Street\\frmSchedualStreetTest.cs",
-              "RelativeDocumentMoniker": "TestAppointments\\Street\\frmSchedualStreetTest.cs",
-              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\TestAppointments\\Street\\frmSchedualStreetTest.cs [Design]",
-              "RelativeToolTip": "TestAppointments\\Street\\frmSchedualStreetTest.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T18:15:28.161Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2026-11-29T01:47:51.53Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "frmSchedualWrittenTestcs.cs",
-              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\TestAppointments\\Written\\frmSchedualWrittenTestcs.cs",
-              "RelativeDocumentMoniker": "TestAppointments\\Written\\frmSchedualWrittenTestcs.cs",
-              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\TestAppointments\\Written\\frmSchedualWrittenTestcs.cs",
-              "RelativeToolTip": "TestAppointments\\Written\\frmSchedualWrittenTestcs.cs",
-              "ViewState": "AgIAADYAAAAAAAAAAADwvzoAAAAqAAAAAAAAAA==",
+              "Title": "clsDriver.cs",
+              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLDBusinessLayer\\clsDriver.cs",
+              "RelativeDocumentMoniker": "..\\DVLDBusinessLayer\\clsDriver.cs",
+              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLDBusinessLayer\\clsDriver.cs",
+              "RelativeToolTip": "..\\DVLDBusinessLayer\\clsDriver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T18:12:00.477Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "frmWrittenTestAppointment.cs",
-              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\TestAppointments\\Written\\frmWrittenTestAppointment.cs",
-              "RelativeDocumentMoniker": "TestAppointments\\Written\\frmWrittenTestAppointment.cs",
-              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\TestAppointments\\Written\\frmWrittenTestAppointment.cs",
-              "RelativeToolTip": "TestAppointments\\Written\\frmWrittenTestAppointment.cs",
-              "ViewState": "AgIAABwAAAAAAAAAAAAgwCIAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T17:58:04.841Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "frmWrittenTestAppointment.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\TestAppointments\\Written\\frmWrittenTestAppointment.cs",
-              "RelativeDocumentMoniker": "TestAppointments\\Written\\frmWrittenTestAppointment.cs",
-              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\TestAppointments\\Written\\frmWrittenTestAppointment.cs [Design]",
-              "RelativeToolTip": "TestAppointments\\Written\\frmWrittenTestAppointment.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T17:58:00.796Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "frmHomePage.cs",
-              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Home\\frmHomePage.cs",
-              "RelativeDocumentMoniker": "Home\\frmHomePage.cs",
-              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Home\\frmHomePage.cs",
-              "RelativeToolTip": "Home\\frmHomePage.cs",
-              "ViewState": "AgIAAGAAAAAAAAAAAAAvwGkAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T17:56:35.091Z",
+              "WhenOpened": "2026-11-29T01:47:42.312Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "frmHomePage.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Home\\frmHomePage.cs",
-              "RelativeDocumentMoniker": "Home\\frmHomePage.cs",
-              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Home\\frmHomePage.cs [Design]",
-              "RelativeToolTip": "Home\\frmHomePage.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T17:56:33.219Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
               "Title": "frmDrivers.cs",
               "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Driving Licenses\\frmDrivers.cs",
               "RelativeDocumentMoniker": "Driving Licenses\\frmDrivers.cs",
               "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Driving Licenses\\frmDrivers.cs",
               "RelativeToolTip": "Driving Licenses\\frmDrivers.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAArwA0AAAAqAAAAAAAAAA==",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABcAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T17:54:54.255Z",
+              "WhenOpened": "2026-11-29T01:46:39.802Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 5,
               "Title": "frmDrivers.cs [Design]",
               "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Driving Licenses\\frmDrivers.cs",
               "RelativeDocumentMoniker": "Driving Licenses\\frmDrivers.cs",
               "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Driving Licenses\\frmDrivers.cs [Design]",
               "RelativeToolTip": "Driving Licenses\\frmDrivers.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T17:52:54.319Z",
+              "WhenOpened": "2026-11-29T01:46:38.494Z",
               "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "DriversData.cs",
-              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLDDataAccessLayer\\DriversData.cs",
-              "RelativeDocumentMoniker": "..\\DVLDDataAccessLayer\\DriversData.cs",
-              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLDDataAccessLayer\\DriversData.cs",
-              "RelativeToolTip": "..\\DVLDDataAccessLayer\\DriversData.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAlwBMAAABJAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "frmPeople.cs",
+              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\People\\frmPeople.cs",
+              "RelativeDocumentMoniker": "People\\frmPeople.cs",
+              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\People\\frmPeople.cs",
+              "RelativeToolTip": "People\\frmPeople.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAACUAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T12:59:39.766Z",
+              "WhenOpened": "2026-11-29T01:45:45.86Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "clsLicense.cs",
-              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLDBusinessLayer\\clsLicense.cs",
-              "RelativeDocumentMoniker": "..\\DVLDBusinessLayer\\clsLicense.cs",
-              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLDBusinessLayer\\clsLicense.cs",
-              "RelativeToolTip": "..\\DVLDBusinessLayer\\clsLicense.cs",
-              "ViewState": "AgIAACYAAAAAAAAAAAAUwCcAAAAMAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "frmPeople.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\People\\frmPeople.cs",
+              "RelativeDocumentMoniker": "People\\frmPeople.cs",
+              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\People\\frmPeople.cs [Design]",
+              "RelativeToolTip": "People\\frmPeople.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T16:56:32.997Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-29T01:45:44.232Z",
+              "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "LicensesData.cs",
-              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLDDataAccessLayer\\LicensesData.cs",
-              "RelativeDocumentMoniker": "..\\DVLDDataAccessLayer\\LicensesData.cs",
-              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLDDataAccessLayer\\LicensesData.cs",
-              "RelativeToolTip": "..\\DVLDDataAccessLayer\\LicensesData.cs",
-              "ViewState": "AgIAAEMAAAAAAAAAAAAMwEoAAAAUAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T16:40:21.077Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 10,
               "Title": "frmManageLocalDrivingLiceseApplications.cs",
               "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Applications\\ManageLocalDrivinigLicseneApplication\\frmManageLocalDrivingLiceseApplications.cs",
               "RelativeDocumentMoniker": "Applications\\ManageLocalDrivinigLicseneApplication\\frmManageLocalDrivingLiceseApplications.cs",
               "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Applications\\ManageLocalDrivinigLicseneApplication\\frmManageLocalDrivingLiceseApplications.cs",
               "RelativeToolTip": "Applications\\ManageLocalDrivinigLicseneApplication\\frmManageLocalDrivingLiceseApplications.cs",
-              "ViewState": "AgIAAGwAAAAAAAAAAAA5wHMAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAAAIQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T16:27:04.763Z",
+              "WhenOpened": "2026-11-29T01:37:40.851Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 7,
+              "Title": "frmIssueDriverLicenseForTheFirstTime.cs",
+              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Driving Licenses\\frmIssueDriverLicenseForTheFirstTime.cs",
+              "RelativeDocumentMoniker": "Driving Licenses\\frmIssueDriverLicenseForTheFirstTime.cs",
+              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Driving Licenses\\frmIssueDriverLicenseForTheFirstTime.cs",
+              "RelativeToolTip": "Driving Licenses\\frmIssueDriverLicenseForTheFirstTime.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAgwE0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T01:12:44.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "frmManageLocalDrivingLiceseApplications.cs [Design]",
               "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Applications\\ManageLocalDrivinigLicseneApplication\\frmManageLocalDrivingLiceseApplications.cs",
               "RelativeDocumentMoniker": "Applications\\ManageLocalDrivinigLicseneApplication\\frmManageLocalDrivingLiceseApplications.cs",
               "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Applications\\ManageLocalDrivinigLicseneApplication\\frmManageLocalDrivingLiceseApplications.cs [Design]",
               "RelativeToolTip": "Applications\\ManageLocalDrivinigLicseneApplication\\frmManageLocalDrivingLiceseApplications.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T16:26:40.026Z",
+              "WhenOpened": "2026-11-29T01:37:36.464Z",
               "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "frmIssueDriverLicenseForTheFirstTime.cs",
-              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Driving Licenses\\frmIssueDriverLicenseForTheFirstTime.cs",
-              "RelativeDocumentMoniker": "Driving Licenses\\frmIssueDriverLicenseForTheFirstTime.cs",
-              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Driving Licenses\\frmIssueDriverLicenseForTheFirstTime.cs",
-              "RelativeToolTip": "Driving Licenses\\frmIssueDriverLicenseForTheFirstTime.cs",
-              "ViewState": "AgIAAEAAAAAAAAAAAAAqwEQAAAAvAAAAAAAAAA==",
+              "DocumentIndex": 13,
+              "Title": "LocalDrivingLicenseApplicationsData.cs",
+              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLDDataAccessLayer\\LocalDrivingLicenseApplicationsData.cs",
+              "RelativeDocumentMoniker": "..\\DVLDDataAccessLayer\\LocalDrivingLicenseApplicationsData.cs",
+              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLDDataAccessLayer\\LocalDrivingLicenseApplicationsData.cs",
+              "RelativeToolTip": "..\\DVLDDataAccessLayer\\LocalDrivingLicenseApplicationsData.cs",
+              "ViewState": "AgIAALwAAAAAAAAAAAA7wD8AAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T16:24:15.74Z",
+              "WhenOpened": "2026-11-29T01:17:37.362Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLDConsoleForTest\\Program.cs",
-              "RelativeDocumentMoniker": "..\\DVLDConsoleForTest\\Program.cs",
-              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLDConsoleForTest\\Program.cs",
-              "RelativeToolTip": "..\\DVLDConsoleForTest\\Program.cs",
-              "ViewState": "AgIAAKAAAAAAAAAAAAAAALAAAAAMAAAAAAAAAA==",
+              "DocumentIndex": 12,
+              "Title": "clsApplication.cs",
+              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLDBusinessLayer\\clsApplication.cs",
+              "RelativeDocumentMoniker": "..\\DVLDBusinessLayer\\clsApplication.cs",
+              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLDBusinessLayer\\clsApplication.cs",
+              "RelativeToolTip": "..\\DVLDBusinessLayer\\clsApplication.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAqwD0AAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T15:45:11.716Z",
+              "WhenOpened": "2026-11-29T01:12:07.149Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "clsDriver.cs",
-              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLDBusinessLayer\\clsDriver.cs",
-              "RelativeDocumentMoniker": "..\\DVLDBusinessLayer\\clsDriver.cs",
-              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLDBusinessLayer\\clsDriver.cs",
-              "RelativeToolTip": "..\\DVLDBusinessLayer\\clsDriver.cs",
-              "ViewState": "AgIAACUAAAAAAAAAAAAqwDEAAAAwAAAAAAAAAA==",
+              "DocumentIndex": 11,
+              "Title": "ApplicationsData.cs",
+              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLDDataAccessLayer\\ApplicationsData.cs",
+              "RelativeDocumentMoniker": "..\\DVLDDataAccessLayer\\ApplicationsData.cs",
+              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLDDataAccessLayer\\ApplicationsData.cs",
+              "RelativeToolTip": "..\\DVLDDataAccessLayer\\ApplicationsData.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAQwHMAAABCAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T13:57:40.87Z",
+              "WhenOpened": "2026-11-29T01:09:36.273Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "frmIssueDriverLicenseForTheFirstTime.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Driving Licenses\\frmIssueDriverLicenseForTheFirstTime.cs",
-              "RelativeDocumentMoniker": "Driving Licenses\\frmIssueDriverLicenseForTheFirstTime.cs",
-              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Driving Licenses\\frmIssueDriverLicenseForTheFirstTime.cs [Design]",
-              "RelativeToolTip": "Driving Licenses\\frmIssueDriverLicenseForTheFirstTime.cs [Design]",
+              "DocumentIndex": 6,
+              "Title": "clsLocalDrivingLicenseApplication.cs",
+              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLDBusinessLayer\\clsLocalDrivingLicenseApplication.cs",
+              "RelativeDocumentMoniker": "..\\DVLDBusinessLayer\\clsLocalDrivingLicenseApplication.cs",
+              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLDBusinessLayer\\clsLocalDrivingLicenseApplication.cs",
+              "RelativeToolTip": "..\\DVLDBusinessLayer\\clsLocalDrivingLicenseApplication.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAqwF0AAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T12:20:26.779Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2026-11-29T01:06:33.675Z",
+              "EditorCaption": ""
             }
           ]
         }
