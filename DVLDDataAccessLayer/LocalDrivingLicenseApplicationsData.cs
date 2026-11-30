@@ -62,39 +62,38 @@ namespace DVLDDataAccessLayer
         }
 
        
-        public static bool IsPersonRegisteredForLocalDrivingLicenseApplication(int PersonID , int LicenseClassID) { 
+        public static int StatusForPersonRegisteredForLocalDrivingLicenseApplication(int PersonID , int LicenseClassID) { 
             SqlConnection conn = new SqlConnection(DatabaseSettings.ConnectionString);
 
-            string query = @"SELECT Found = 1 FROM Applications
-                            INNER JOIN LocalDrivingLicenseApplications
-                            ON Applications.ApplicationID = LocalDrivingLicenseApplications.ApplicationID
-                            WHERE Applications.ApplicationStatus != 2 
-                            AND  Applications.ApplicationPersonID = @PersonID
-                            AND LocalDrivingLicenseApplications.LicenseClassID = @LicenseClassID";
+            string query = @"SELECT Result = (Applications.ApplicationStatus) FROM Applications
+                             INNER JOIN LocalDrivingLicenseApplications
+                             ON Applications.ApplicationID = LocalDrivingLicenseApplications.ApplicationID
+                             AND  Applications.ApplicationPersonID = @PersonID
+                             AND LocalDrivingLicenseApplications.LicenseClassID = @LicenseClassID";
 
             SqlCommand command = new SqlCommand( query, conn );
 
             command.Parameters.AddWithValue("@PersonID", PersonID);
             command.Parameters.AddWithValue("@LicenseClassID", LicenseClassID);
 
-            bool isFound;
+            int result;
             try
             {
                 conn.Open();
 
                 object Value = command.ExecuteScalar();
 
-                isFound = Value != null;
-
+                result = Convert.ToInt32(Value);
+                
             }
             catch (Exception ex)
             {
-                isFound = false;
+                 result = -1;
             }
             finally { 
                 conn.Close ();
             }
-            return isFound;
+            return result;
         }
 
 

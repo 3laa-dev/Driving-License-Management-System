@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Data;
 using System.Data.SqlClient;
 using System.Linq;
+using System.Runtime.InteropServices;
 using System.Text;
 using System.Threading.Tasks;
 
@@ -20,7 +21,7 @@ namespace DVLDDataAccessLayer
                                        ,string  Notes
                                        ,decimal  PaidFees
                                        ,bool isActive
-                                       ,int IssueReason) {
+                                       ,byte IssueReason) {
             using (SqlConnection conn = new SqlConnection(DatabaseSettings.ConnectionString)) {
                 string query = $@"INSERT INTO Licenses
                                        (ApplicationID
@@ -78,7 +79,168 @@ namespace DVLDDataAccessLayer
                     
                     }   
             }
-        }       
+        }
+
+        public static bool GetLicenseByID(int LicenseID
+                                       , ref int ApplicationID
+                                       , ref int DriverID
+                                       , ref int LicenseClassID
+                                       , ref int CreatedByUserID
+                                       , ref DateTime IssueDate
+                                       , ref DateTime ExpirationDate
+                                       , ref string Notes
+                                       , ref decimal PaidFees
+                                       , ref bool isActive
+                                       , ref byte IssueReason)
+        {
+            using (SqlConnection conn = new SqlConnection(DatabaseSettings.ConnectionString)) {
+                string query = $@"SELECT * FROM Licenses
+                                 WHERE LicenseID = @LicenseID";
+                using (SqlCommand command = new SqlCommand(query , conn)) {
+                    command.Parameters.AddWithValue("@LicenseID", LicenseID);
+
+                    try
+                    {
+                        conn.Open();
+                        using (SqlDataReader reader = command.ExecuteReader())
+                        {
+                            if (reader.Read())
+                            {
+                                ApplicationID = (int)reader["ApplicationID"];
+                                DriverID = (int)reader["DriverID"];
+                                LicenseClassID = (int)reader["LicenseClassID"];
+                                CreatedByUserID = (int)reader["CreatedByUserID"];
+                                IssueDate = (DateTime)reader["IssueDate"];
+                                ExpirationDate = (DateTime)reader["ExpirationDate"];
+                                Notes = reader["Notes"].ToString();
+                                PaidFees = (decimal)reader["PaidFees"];
+                                isActive = (bool)reader["isActive"];
+                                IssueReason = (byte)reader["IssueReason"];
+                                return true;
+                            }
+                            else
+                                return false;
+                        }
+                    }
+                    catch (Exception ex) { 
+                        return false;
+                    }
+                
+                }
+
+            }
+        }
+
+        public static bool GetLicenseByApplicationID(
+                                        int ApplicationID
+                                       , ref int LicenseID
+                                       , ref int DriverID
+                                       , ref int LicenseClassID
+                                       , ref int CreatedByUserID
+                                       , ref DateTime IssueDate
+                                       , ref DateTime ExpirationDate
+                                       , ref string Notes
+                                       , ref decimal PaidFees
+                                       , ref bool isActive
+                                       , ref byte IssueReason)
+        {
+            using (SqlConnection conn = new SqlConnection(DatabaseSettings.ConnectionString))
+            {
+                string query = $@"SELECT * FROM Licenses
+                                 WHERE ApplicationID = @ApplicationID";
+                using (SqlCommand command = new SqlCommand(query, conn))
+                {
+                    command.Parameters.AddWithValue("@ApplicationID", ApplicationID);
+
+                    try
+                    {
+                        conn.Open();
+                        using (SqlDataReader reader = command.ExecuteReader())
+                        {
+                            if (reader.Read())
+                            {
+                                LicenseID = (int)reader["LicenseID"];
+                                DriverID = (int)reader["DriverID"];
+                                LicenseClassID = (int)reader["LicenseClassID"];
+                                CreatedByUserID = (int)reader["CreatedByUserID"];
+                                IssueDate = (DateTime)reader["IssueDate"];
+                                ExpirationDate = (DateTime)reader["ExpirationDate"];
+                                Notes = reader["Notes"].ToString();
+                                PaidFees = (decimal)reader["PaidFees"];
+                                isActive = (bool)reader["isActive"];
+                                IssueReason = (byte)reader["IssueReason"];
+                                return true;
+                            }
+                            else
+                                return false;
+                        }
+                    }
+                    catch (Exception ex)
+                    {
+                        return false;
+                    }
+
+                }
+
+            }
+        }
+
+        public static bool GetLicenseByLocalDrivingLicenseApplicationID(
+                                        int ApplicationID
+                                       , ref int LicenseID
+                                       , ref int DriverID
+                                       , ref int LicenseClassID
+                                       , ref int CreatedByUserID
+                                       , ref DateTime IssueDate
+                                       , ref DateTime ExpirationDate
+                                       , ref string Notes
+                                       , ref decimal PaidFees
+                                       , ref bool isActive
+                                       , ref byte IssueReason)
+        {
+            using (SqlConnection conn = new SqlConnection(DatabaseSettings.ConnectionString))
+            {
+                string query = $@"SELECT * FROM Licenses
+                                 INNER JOIN  LocalDrivingLicenseApplications 
+                                 ON LocalDrivingLicenseApplications.ApplicationID = Licenses.ApplicationID
+                                 WHERE LocalDrivingLicenseApplications.LocalDrivingLicenseApplicationID = @ApplicationID ";
+                using (SqlCommand command = new SqlCommand(query, conn))
+                {
+                    command.Parameters.AddWithValue("@ApplicationID", ApplicationID);
+
+                    try
+                    {
+                        conn.Open();
+                        using (SqlDataReader reader = command.ExecuteReader())
+                        {
+                            if (reader.Read())
+                            {
+                                LicenseID = (int)reader["LicenseID"];
+                                DriverID = (int)reader["DriverID"];
+                                LicenseClassID = (int)reader["LicenseClassID"];
+                                CreatedByUserID = (int)reader["CreatedByUserID"];
+                                IssueDate = (DateTime)reader["IssueDate"];
+                                ExpirationDate = (DateTime)reader["ExpirationDate"];
+                                Notes = reader["Notes"].ToString();
+                                PaidFees = (decimal)reader["PaidFees"];
+                                isActive = (bool)reader["isActive"];
+                                IssueReason = (byte)reader["IssueReason"];
+                                return true;
+                            }
+                            else
+                                return false;
+                        }
+                    }
+                    catch (Exception ex)
+                    {
+                        return false;
+                    }
+
+                }
+
+            }
+        }
+
 
     }
 }

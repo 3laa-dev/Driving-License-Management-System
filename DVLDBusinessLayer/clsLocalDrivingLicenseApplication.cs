@@ -98,8 +98,8 @@ namespace DVLDBusinessLayer
 
         }
 
-        public static bool IsPersonRegisteredForLocalDrivingLicenseApplication(int PersonID , int LicenseClassID) {
-            return LocalDrivingLicenseApplicationsData.IsPersonRegisteredForLocalDrivingLicenseApplication(PersonID, LicenseClassID);
+        public static int StatusForPersonRegisteredForLocalDrivingLicenseApplication(int PersonID , int LicenseClassID) {
+            return LocalDrivingLicenseApplicationsData.StatusForPersonRegisteredForLocalDrivingLicenseApplication(PersonID, LicenseClassID);
         }
         public static DataTable GetAllLocalDrivingLicenseApplication()
         {

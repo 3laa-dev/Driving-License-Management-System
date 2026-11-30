@@ -77,9 +77,10 @@ namespace DVLD.Applications.NewApplication
 
         private void button3_Click(object sender, EventArgs e)
         {
-            if (!clsLocalDrivingLicenseApplication.
-                    IsPersonRegisteredForLocalDrivingLicenseApplication
-                    (ctrlPersonCardWithFilter1.person.PersonID , (int)cbLicenseClass.SelectedValue))
+            int status = clsLocalDrivingLicenseApplication.
+                StatusForPersonRegisteredForLocalDrivingLicenseApplication
+                (ctrlPersonCardWithFilter1.person.PersonID, (int)cbLicenseClass.SelectedValue);
+            if (status == 0)
             {
                 clsLocalDrivingLicenseApplication NewApp = new clsLocalDrivingLicenseApplication();
                 NewApp.ApplicationPersonID = this.person.PersonID;
@@ -97,11 +98,16 @@ namespace DVLD.Applications.NewApplication
                     MessageBox.Show("Process  failed");
                 }
             }
-            else
+            else if (status == 2)
             {
                 MessageBox.Show($@"Choose another License Class,
                                     the selected Person Already have an active
                                         application for the selected
+                                 class with id={ctrlPersonCardWithFilter1.person.PersonID}");
+            }
+            else if (status == 1) {
+                MessageBox.Show($@"Choose another License Class,
+                                    the selected Person Already have an License Form This Type
                                  class with id={ctrlPersonCardWithFilter1.person.PersonID}");
             }
 

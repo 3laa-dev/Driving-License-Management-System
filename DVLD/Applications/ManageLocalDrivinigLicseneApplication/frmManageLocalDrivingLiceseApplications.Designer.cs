@@ -43,10 +43,14 @@
             this.sechedualVisionTestToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.schedualWritenTestToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.schedualStreetTestToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.countOfRecords = new System.Windows.Forms.Label();
-            this.label3 = new System.Windows.Forms.Label();
             this.toolStripMenuItem1 = new System.Windows.Forms.ToolStripSeparator();
             this.issueDrivingLicenseToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.countOfRecords = new System.Windows.Forms.Label();
+            this.label3 = new System.Windows.Forms.Label();
+            this.toolStripMenuItem3 = new System.Windows.Forms.ToolStripSeparator();
+            this.showDrivingLicenseToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.toolStripMenuItem2 = new System.Windows.Forms.ToolStripSeparator();
+            this.showPersonLicenseHistoryToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.contextMenuStrip1.SuspendLayout();
@@ -133,16 +137,20 @@
             this.cancelToolStripMenuItem,
             this.schedualToolStripMenuItem,
             this.toolStripMenuItem1,
-            this.issueDrivingLicenseToolStripMenuItem});
+            this.issueDrivingLicenseToolStripMenuItem,
+            this.toolStripMenuItem3,
+            this.showDrivingLicenseToolStripMenuItem,
+            this.toolStripMenuItem2,
+            this.showPersonLicenseHistoryToolStripMenuItem});
             this.contextMenuStrip1.Name = "contextMenuStrip1";
-            this.contextMenuStrip1.Size = new System.Drawing.Size(219, 116);
+            this.contextMenuStrip1.Size = new System.Drawing.Size(269, 180);
             this.contextMenuStrip1.Opening += new System.ComponentModel.CancelEventHandler(this.contextMenuStrip1_Opening);
             // 
             // cancelToolStripMenuItem
             // 
             this.cancelToolStripMenuItem.Image = ((System.Drawing.Image)(resources.GetObject("cancelToolStripMenuItem.Image")));
             this.cancelToolStripMenuItem.Name = "cancelToolStripMenuItem";
-            this.cancelToolStripMenuItem.Size = new System.Drawing.Size(218, 26);
+            this.cancelToolStripMenuItem.Size = new System.Drawing.Size(222, 26);
             this.cancelToolStripMenuItem.Text = "Cancel";
             this.cancelToolStripMenuItem.Click += new System.EventHandler(this.cancelToolStripMenuItem_Click);
             // 
@@ -154,7 +162,7 @@
             this.schedualStreetTestToolStripMenuItem});
             this.schedualToolStripMenuItem.Image = ((System.Drawing.Image)(resources.GetObject("schedualToolStripMenuItem.Image")));
             this.schedualToolStripMenuItem.Name = "schedualToolStripMenuItem";
-            this.schedualToolStripMenuItem.Size = new System.Drawing.Size(218, 26);
+            this.schedualToolStripMenuItem.Size = new System.Drawing.Size(222, 26);
             this.schedualToolStripMenuItem.Text = "Schedual Tests";
             this.schedualToolStripMenuItem.Click += new System.EventHandler(this.schedualToolStripMenuItem_Click);
             // 
@@ -182,6 +190,19 @@
             this.schedualStreetTestToolStripMenuItem.Text = "Schedual Street Test";
             this.schedualStreetTestToolStripMenuItem.Click += new System.EventHandler(this.schedualStreetTestToolStripMenuItem_Click);
             // 
+            // toolStripMenuItem1
+            // 
+            this.toolStripMenuItem1.Name = "toolStripMenuItem1";
+            this.toolStripMenuItem1.Size = new System.Drawing.Size(219, 6);
+            // 
+            // issueDrivingLicenseToolStripMenuItem
+            // 
+            this.issueDrivingLicenseToolStripMenuItem.Image = ((System.Drawing.Image)(resources.GetObject("issueDrivingLicenseToolStripMenuItem.Image")));
+            this.issueDrivingLicenseToolStripMenuItem.Name = "issueDrivingLicenseToolStripMenuItem";
+            this.issueDrivingLicenseToolStripMenuItem.Size = new System.Drawing.Size(222, 26);
+            this.issueDrivingLicenseToolStripMenuItem.Text = "Issue Driving License";
+            this.issueDrivingLicenseToolStripMenuItem.Click += new System.EventHandler(this.issueDrivingLicenseToolStripMenuItem_Click);
+            // 
             // countOfRecords
             // 
             this.countOfRecords.AutoSize = true;
@@ -202,17 +223,30 @@
             this.label3.TabIndex = 28;
             this.label3.Text = "#Recors:";
             // 
-            // toolStripMenuItem1
+            // toolStripMenuItem3
             // 
-            this.toolStripMenuItem1.Name = "toolStripMenuItem1";
-            this.toolStripMenuItem1.Size = new System.Drawing.Size(215, 6);
+            this.toolStripMenuItem3.Name = "toolStripMenuItem3";
+            this.toolStripMenuItem3.Size = new System.Drawing.Size(219, 6);
             // 
-            // issueDrivingLicenseToolStripMenuItem
+            // showDrivingLicenseToolStripMenuItem
             // 
-            this.issueDrivingLicenseToolStripMenuItem.Name = "issueDrivingLicenseToolStripMenuItem";
-            this.issueDrivingLicenseToolStripMenuItem.Size = new System.Drawing.Size(218, 26);
-            this.issueDrivingLicenseToolStripMenuItem.Text = "Issue Driving License";
-            this.issueDrivingLicenseToolStripMenuItem.Click += new System.EventHandler(this.issueDrivingLicenseToolStripMenuItem_Click);
+            this.showDrivingLicenseToolStripMenuItem.Image = ((System.Drawing.Image)(resources.GetObject("showDrivingLicenseToolStripMenuItem.Image")));
+            this.showDrivingLicenseToolStripMenuItem.Name = "showDrivingLicenseToolStripMenuItem";
+            this.showDrivingLicenseToolStripMenuItem.Size = new System.Drawing.Size(268, 26);
+            this.showDrivingLicenseToolStripMenuItem.Text = "Show Driving License";
+            this.showDrivingLicenseToolStripMenuItem.Click += new System.EventHandler(this.showDrivingLicenseToolStripMenuItem_Click);
+            // 
+            // toolStripMenuItem2
+            // 
+            this.toolStripMenuItem2.Name = "toolStripMenuItem2";
+            this.toolStripMenuItem2.Size = new System.Drawing.Size(265, 6);
+            // 
+            // showPersonLicenseHistoryToolStripMenuItem
+            // 
+            this.showPersonLicenseHistoryToolStripMenuItem.Image = ((System.Drawing.Image)(resources.GetObject("showPersonLicenseHistoryToolStripMenuItem.Image")));
+            this.showPersonLicenseHistoryToolStripMenuItem.Name = "showPersonLicenseHistoryToolStripMenuItem";
+            this.showPersonLicenseHistoryToolStripMenuItem.Size = new System.Drawing.Size(268, 26);
+            this.showPersonLicenseHistoryToolStripMenuItem.Text = "Show Person License History";
             // 
             // frmManageLocalDrivingLiceseApplications
             // 
@@ -257,5 +291,9 @@
         private System.Windows.Forms.ToolStripMenuItem schedualStreetTestToolStripMenuItem;
         private System.Windows.Forms.ToolStripSeparator toolStripMenuItem1;
         private System.Windows.Forms.ToolStripMenuItem issueDrivingLicenseToolStripMenuItem;
+        private System.Windows.Forms.ToolStripSeparator toolStripMenuItem3;
+        private System.Windows.Forms.ToolStripMenuItem showDrivingLicenseToolStripMenuItem;
+        private System.Windows.Forms.ToolStripSeparator toolStripMenuItem2;
+        private System.Windows.Forms.ToolStripMenuItem showPersonLicenseHistoryToolStripMenuItem;
     }
 }

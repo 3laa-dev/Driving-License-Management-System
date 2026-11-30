@@ -1,6 +1,7 @@
 ﻿using DVLDDataAccessLayer;
 using System;
 using System.Collections.Generic;
+using System.ComponentModel;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -10,6 +11,7 @@ namespace DVLDBusinessLayer
     public class clsLicense
     {
         enMode Mode;
+        public int LicenseID { set; get; }
         public int ApplicationID { set; get; }
         public int DriverID { set; get; }
         public int LicenseClassID { set; get; }
@@ -19,9 +21,10 @@ namespace DVLDBusinessLayer
         public string Notes { set; get; }
         public decimal PaidFees { set; get; }
         public bool isActive { set; get; }
-        public int IssueReason { set; get; }
+        public byte IssueReason { set; get; }
 
         public clsLicense() {
+            this.LicenseID = -1;
             this.ApplicationID = -1;
             this.DriverID = -1;
             this.LicenseClassID  = -1;
@@ -36,6 +39,67 @@ namespace DVLDBusinessLayer
             this.Mode = enMode.AddNew;
         }
 
+        clsLicense (int LicenseID , int applicationID, int driverID, int licenseClassID, int createdByUserID, DateTime issueDate, DateTime expirationDate, string notes, decimal paidFees, bool isActive, byte issueReason)
+        {
+            Mode = enMode.Update;
+            this.LicenseID = LicenseID;
+            ApplicationID = applicationID;
+            DriverID = driverID;
+            LicenseClassID = licenseClassID;
+            CreatedByUserID = createdByUserID;
+            IssueDate = issueDate;
+            ExpirationDate = expirationDate;
+            Notes = notes;
+            PaidFees = paidFees;
+            this.isActive = isActive;
+            IssueReason = issueReason;
+        }
+
+
+        public static clsLicense FindByLicenseID(int LicenseID) {
+            int ApplicationID = -1;
+            int DriverID = -1;
+            int LicenseClassID = -1;
+            int CreatedByUserID = -1;
+            DateTime IssueDate = DateTime.Now;
+            DateTime ExpirationDate = DateTime.Now;
+            string Notes = "";
+            decimal PaidFees = 0;
+            bool isActive = false;
+            byte IssueReason = 0;
+            return LicensesData.GetLicenseByID(LicenseID, ref ApplicationID, ref DriverID, ref LicenseClassID, ref CreatedByUserID, ref IssueDate, ref ExpirationDate, ref Notes, ref PaidFees, ref isActive, ref IssueReason) ?
+                new clsLicense(LicenseID, ApplicationID, DriverID, LicenseClassID, CreatedByUserID, IssueDate, ExpirationDate, Notes, PaidFees, isActive, IssueReason) : null ;
+        }
+        public static clsLicense FindByApplicationID(int ApplicationID)
+        {
+            int LicenseID = -1;
+            int DriverID = -1;
+            int LicenseClassID = -1;
+            int CreatedByUserID = -1;
+            DateTime IssueDate = DateTime.Now;
+            DateTime ExpirationDate = DateTime.Now;
+            string Notes = "";
+            decimal PaidFees = 0;
+            bool isActive = false;
+            byte IssueReason = 0;
+            return LicensesData.GetLicenseByApplicationID(ApplicationID, ref LicenseID, ref DriverID, ref LicenseClassID, ref CreatedByUserID, ref IssueDate, ref ExpirationDate, ref Notes, ref PaidFees, ref isActive, ref IssueReason) ?
+                new clsLicense(LicenseID, ApplicationID, DriverID, LicenseClassID, CreatedByUserID, IssueDate, ExpirationDate, Notes, PaidFees, isActive, IssueReason) : null;
+        }
+        public static clsLicense FindByLocalDrivingLicenseApplicationID(int ApplicationID)
+        {
+            int LicenseID = -1;
+            int DriverID = -1;
+            int LicenseClassID = -1;
+            int CreatedByUserID = -1;
+            DateTime IssueDate = DateTime.Now;
+            DateTime ExpirationDate = DateTime.Now;
+            string Notes = "";
+            decimal PaidFees = 0;
+            bool isActive = false;
+            byte IssueReason = 0;
+            return LicensesData.GetLicenseByLocalDrivingLicenseApplicationID(ApplicationID, ref LicenseID, ref DriverID, ref LicenseClassID, ref CreatedByUserID, ref IssueDate, ref ExpirationDate, ref Notes, ref PaidFees, ref isActive, ref IssueReason) ?
+                new clsLicense(LicenseID, ApplicationID, DriverID, LicenseClassID, CreatedByUserID, IssueDate, ExpirationDate, Notes, PaidFees, isActive, IssueReason) : null;
+        }
         bool _CreateLicense() {
             this.LicenseClassID = LicensesData.CreateLisences(ApplicationID
            , DriverID

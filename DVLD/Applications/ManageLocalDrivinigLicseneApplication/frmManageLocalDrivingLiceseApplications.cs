@@ -101,9 +101,13 @@ namespace DVLD.Applications.ManageLocalDrivinigLicseneApplication
             else if( _PassedTests == 3)
                 EnableToolStripMenuItems(false);
 
-            bool isCancelled = (dataGridView1.CurrentRow.Cells["ApplicationStatus"].Value.ToString() == "Cancelled");
-            if (isCancelled)
-                contextMenuStrip1.Enabled = false;
+            string status =  dataGridView1.CurrentRow.Cells["ApplicationStatus"].Value.ToString(); 
+            contextMenuStrip1.Enabled = status != "Cancelled";
+            issueDrivingLicenseToolStripMenuItem.Enabled = status != "Completed";
+            cancelToolStripMenuItem.Enabled = status != "Completed";
+
+
+
         }
 
         private void schedualWritenTestToolStripMenuItem_Click(object sender, EventArgs e)
@@ -138,6 +142,13 @@ namespace DVLD.Applications.ManageLocalDrivinigLicseneApplication
             frmIssueDriverLicenseForTheFirstTime frm = new frmIssueDriverLicenseForTheFirstTime(app);
             frm.refresh1 += () => { frmManageLocalDrivingLiceseApplications_Load(null , null); };
             frm.ShowDialog();
+        }
+
+        private void showDrivingLicenseToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            int id = Convert.ToInt32(dataGridView1.CurrentRow.Cells["LocalDrivingLicenseApplicationID"].Value.ToString());
+            clsLicense license = clsLicense.FindByLocalDrivingLicenseApplicationID(id);
+            new frmDrivingLicenseInfo(license).ShowDialog();    
         }
     }
 }

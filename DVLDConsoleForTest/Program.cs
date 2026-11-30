@@ -174,7 +174,8 @@ namespace DVLDConsoleForTest
             //    Console.WriteLine(dr["CreatedDate"]);
             //}
 
-            
+            clsLicense license = clsLicense.Find(17);
+            license = null;
             
             Console.ReadKey();
         }

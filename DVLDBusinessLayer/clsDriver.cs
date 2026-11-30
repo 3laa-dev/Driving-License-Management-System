@@ -16,11 +16,14 @@ namespace DVLDBusinessLayer
         public int CreatedByUserID { set; get; }
         public DateTime CreatedDate { set; get; }
 
+        public Person Person { set; get; }
+
         public clsDriver() {
             this.DriverID = -1;
             this.CreatedByUserID = -1;
             this.CreatedDate = DateTime.Now;    
             this.CreatedByUserID = -1;
+            this.Person = null;
 
             this.Mode = enMode.AddNew;
         }
@@ -29,6 +32,7 @@ namespace DVLDBusinessLayer
             this.PersonID = PersonID;
             this.CreatedByUserID =  CreatedByUserID;
             this.CreatedDate = CreatedDate;
+            this.Person = Person.Find(PersonID );
 
             this.Mode = enMode.Update;
         }

@@ -59,6 +59,12 @@
     <Compile Include="Applications\ApplicationTypes\frmUpdateAplicationType.Designer.cs">
       <DependentUpon>frmUpdateAplicationType.cs</DependentUpon>
     </Compile>
+    <Compile Include="Applications\International License Application\frmInternationalLicenseApplication.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Applications\International License Application\frmInternationalLicenseApplication.Designer.cs">
+      <DependentUpon>frmInternationalLicenseApplication.cs</DependentUpon>
+    </Compile>
     <Compile Include="Applications\ManageLocalDrivinigLicseneApplication\frmManageLocalDrivingLiceseApplications.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -78,6 +84,18 @@
     <Compile Include="Componenets\ctrlApplicationInfo.Designer.cs">
       <DependentUpon>ctrlApplicationInfo.cs</DependentUpon>
     </Compile>
+    <Compile Include="Componenets\ctrlDrivingLicenseInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Componenets\ctrlDrivingLicenseInfo.Designer.cs">
+      <DependentUpon>ctrlDrivingLicenseInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Componenets\ctrlInternalApplicationInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Componenets\ctrlInternalApplicationInfo.Designer.cs">
+      <DependentUpon>ctrlInternalApplicationInfo.cs</DependentUpon>
+    </Compile>
     <Compile Include="Componenets\ctrlLocalDrivingLicesnseApplication.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -95,6 +113,12 @@
     </Compile>
     <Compile Include="Driving Licenses\frmDrivers.Designer.cs">
       <DependentUpon>frmDrivers.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Driving Licenses\frmDrivingLicenseInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Driving Licenses\frmDrivingLicenseInfo.Designer.cs">
+      <DependentUpon>frmDrivingLicenseInfo.cs</DependentUpon>
     </Compile>
     <Compile Include="Driving Licenses\frmIssueDriverLicenseForTheFirstTime.cs">
       <SubType>Form</SubType>
@@ -268,6 +292,9 @@
     <EmbeddedResource Include="Applications\ApplicationTypes\frmUpdateAplicationType.resx">
       <DependentUpon>frmUpdateAplicationType.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Applications\International License Application\frmInternationalLicenseApplication.resx">
+      <DependentUpon>frmInternationalLicenseApplication.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Applications\ManageLocalDrivinigLicseneApplication\frmManageLocalDrivingLiceseApplications.resx">
       <DependentUpon>frmManageLocalDrivingLiceseApplications.cs</DependentUpon>
     </EmbeddedResource>
@@ -279,6 +306,12 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Componenets\ctrlApplicationInfo.resx">
       <DependentUpon>ctrlApplicationInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Componenets\ctrlDrivingLicenseInfo.resx">
+      <DependentUpon>ctrlDrivingLicenseInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Componenets\ctrlInternalApplicationInfo.resx">
+      <DependentUpon>ctrlInternalApplicationInfo.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Componenets\ctrlLocalDrivingLicesnseApplication.resx">
       <DependentUpon>ctrlLocalDrivingLicesnseApplication.cs</DependentUpon>
@@ -294,6 +327,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Driving Licenses\frmDrivers.resx">
       <DependentUpon>frmDrivers.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Driving Licenses\frmDrivingLicenseInfo.resx">
+      <DependentUpon>frmDrivingLicenseInfo.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Driving Licenses\frmIssueDriverLicenseForTheFirstTime.resx">
       <DependentUpon>frmIssueDriverLicenseForTheFirstTime.cs</DependentUpon>
