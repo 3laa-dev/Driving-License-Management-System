@@ -1,4 +1,5 @@
 ﻿using DVLD.Applications.ApplicationTypes;
+using DVLD.Applications.International_License_Application;
 using DVLD.Applications.ManageLocalDrivinigLicseneApplication;
 using DVLD.Applications.NewApplication;
 using DVLD.Auth;
@@ -104,6 +105,11 @@ namespace DVLD
         private void driversToolStripMenuItem_Click(object sender, EventArgs e)
         {
             new frmDrivers().ShowDialog();
+        }
+
+        private void internationalDrivingLicenseToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            new frmInternationalLicenseApplication().ShowDialog();
         }
     }
 }

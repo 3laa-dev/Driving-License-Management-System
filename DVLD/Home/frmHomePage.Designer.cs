@@ -106,7 +106,7 @@
             this.toolStripMenuItem7});
             this.inProcessToolStripMenuItem.Image = ((System.Drawing.Image)(resources.GetObject("inProcessToolStripMenuItem.Image")));
             this.inProcessToolStripMenuItem.Name = "inProcessToolStripMenuItem";
-            this.inProcessToolStripMenuItem.Size = new System.Drawing.Size(385, 36);
+            this.inProcessToolStripMenuItem.Size = new System.Drawing.Size(425, 66);
             this.inProcessToolStripMenuItem.Text = "Driving License Services";
             this.inProcessToolStripMenuItem.Click += new System.EventHandler(this.inProcessToolStripMenuItem_Click);
             // 
@@ -118,38 +118,39 @@
             this.internationalDrivingLicenseToolStripMenuItem});
             this.localDrivingLicenseToolStripMenuItem.Image = ((System.Drawing.Image)(resources.GetObject("localDrivingLicenseToolStripMenuItem.Image")));
             this.localDrivingLicenseToolStripMenuItem.Name = "localDrivingLicenseToolStripMenuItem";
-            this.localDrivingLicenseToolStripMenuItem.Size = new System.Drawing.Size(320, 36);
+            this.localDrivingLicenseToolStripMenuItem.Size = new System.Drawing.Size(360, 66);
             this.localDrivingLicenseToolStripMenuItem.Text = "New Driving License";
             // 
             // localDrivingLicenseToolStripMenuItem1
             // 
             this.localDrivingLicenseToolStripMenuItem1.Image = ((System.Drawing.Image)(resources.GetObject("localDrivingLicenseToolStripMenuItem1.Image")));
             this.localDrivingLicenseToolStripMenuItem1.Name = "localDrivingLicenseToolStripMenuItem1";
-            this.localDrivingLicenseToolStripMenuItem1.Size = new System.Drawing.Size(412, 36);
+            this.localDrivingLicenseToolStripMenuItem1.Size = new System.Drawing.Size(452, 66);
             this.localDrivingLicenseToolStripMenuItem1.Text = "Local Driving License";
             this.localDrivingLicenseToolStripMenuItem1.Click += new System.EventHandler(this.localDrivingLicenseToolStripMenuItem1_Click);
             // 
             // toolStripMenuItem8
             // 
             this.toolStripMenuItem8.Name = "toolStripMenuItem8";
-            this.toolStripMenuItem8.Size = new System.Drawing.Size(409, 6);
+            this.toolStripMenuItem8.Size = new System.Drawing.Size(449, 6);
             // 
             // internationalDrivingLicenseToolStripMenuItem
             // 
             this.internationalDrivingLicenseToolStripMenuItem.Image = ((System.Drawing.Image)(resources.GetObject("internationalDrivingLicenseToolStripMenuItem.Image")));
             this.internationalDrivingLicenseToolStripMenuItem.Name = "internationalDrivingLicenseToolStripMenuItem";
-            this.internationalDrivingLicenseToolStripMenuItem.Size = new System.Drawing.Size(412, 36);
+            this.internationalDrivingLicenseToolStripMenuItem.Size = new System.Drawing.Size(452, 66);
             this.internationalDrivingLicenseToolStripMenuItem.Text = "International Driving License";
+            this.internationalDrivingLicenseToolStripMenuItem.Click += new System.EventHandler(this.internationalDrivingLicenseToolStripMenuItem_Click);
             // 
             // toolStripMenuItem7
             // 
             this.toolStripMenuItem7.Name = "toolStripMenuItem7";
-            this.toolStripMenuItem7.Size = new System.Drawing.Size(317, 6);
+            this.toolStripMenuItem7.Size = new System.Drawing.Size(357, 6);
             // 
             // toolStripMenuItem2
             // 
             this.toolStripMenuItem2.Name = "toolStripMenuItem2";
-            this.toolStripMenuItem2.Size = new System.Drawing.Size(382, 6);
+            this.toolStripMenuItem2.Size = new System.Drawing.Size(422, 6);
             // 
             // inProcessToolStripMenuItem1
             // 
@@ -157,7 +158,7 @@
             this.localDrivingLicesnseApplicationsToolStripMenuItem});
             this.inProcessToolStripMenuItem1.Image = ((System.Drawing.Image)(resources.GetObject("inProcessToolStripMenuItem1.Image")));
             this.inProcessToolStripMenuItem1.Name = "inProcessToolStripMenuItem1";
-            this.inProcessToolStripMenuItem1.Size = new System.Drawing.Size(385, 36);
+            this.inProcessToolStripMenuItem1.Size = new System.Drawing.Size(425, 66);
             this.inProcessToolStripMenuItem1.Text = "Manage Applications";
             // 
             // localDrivingLicesnseApplicationsToolStripMenuItem
@@ -171,48 +172,48 @@
             // toolStripMenuItem3
             // 
             this.toolStripMenuItem3.Name = "toolStripMenuItem3";
-            this.toolStripMenuItem3.Size = new System.Drawing.Size(382, 6);
+            this.toolStripMenuItem3.Size = new System.Drawing.Size(422, 6);
             // 
             // inProcessToolStripMenuItem2
             // 
             this.inProcessToolStripMenuItem2.Name = "inProcessToolStripMenuItem2";
-            this.inProcessToolStripMenuItem2.Size = new System.Drawing.Size(385, 36);
+            this.inProcessToolStripMenuItem2.Size = new System.Drawing.Size(425, 66);
             this.inProcessToolStripMenuItem2.Text = "In Process";
             // 
             // toolStripMenuItem4
             // 
             this.toolStripMenuItem4.Name = "toolStripMenuItem4";
-            this.toolStripMenuItem4.Size = new System.Drawing.Size(382, 6);
+            this.toolStripMenuItem4.Size = new System.Drawing.Size(422, 6);
             // 
             // inProcessToolStripMenuItem3
             // 
             this.inProcessToolStripMenuItem3.Name = "inProcessToolStripMenuItem3";
-            this.inProcessToolStripMenuItem3.Size = new System.Drawing.Size(385, 36);
+            this.inProcessToolStripMenuItem3.Size = new System.Drawing.Size(425, 66);
             this.inProcessToolStripMenuItem3.Text = "In Process";
             // 
             // toolStripMenuItem5
             // 
             this.toolStripMenuItem5.Name = "toolStripMenuItem5";
-            this.toolStripMenuItem5.Size = new System.Drawing.Size(382, 6);
+            this.toolStripMenuItem5.Size = new System.Drawing.Size(422, 6);
             // 
             // manageTestTypesToolStripMenuItem
             // 
             this.manageTestTypesToolStripMenuItem.Image = ((System.Drawing.Image)(resources.GetObject("manageTestTypesToolStripMenuItem.Image")));
             this.manageTestTypesToolStripMenuItem.Name = "manageTestTypesToolStripMenuItem";
-            this.manageTestTypesToolStripMenuItem.Size = new System.Drawing.Size(385, 36);
+            this.manageTestTypesToolStripMenuItem.Size = new System.Drawing.Size(425, 66);
             this.manageTestTypesToolStripMenuItem.Text = "Manage Application Types";
             this.manageTestTypesToolStripMenuItem.Click += new System.EventHandler(this.manageTestTypesToolStripMenuItem_Click);
             // 
             // toolStripMenuItem6
             // 
             this.toolStripMenuItem6.Name = "toolStripMenuItem6";
-            this.toolStripMenuItem6.Size = new System.Drawing.Size(382, 6);
+            this.toolStripMenuItem6.Size = new System.Drawing.Size(422, 6);
             // 
             // manageTestTypesToolStripMenuItem1
             // 
             this.manageTestTypesToolStripMenuItem1.Image = ((System.Drawing.Image)(resources.GetObject("manageTestTypesToolStripMenuItem1.Image")));
             this.manageTestTypesToolStripMenuItem1.Name = "manageTestTypesToolStripMenuItem1";
-            this.manageTestTypesToolStripMenuItem1.Size = new System.Drawing.Size(385, 36);
+            this.manageTestTypesToolStripMenuItem1.Size = new System.Drawing.Size(425, 66);
             this.manageTestTypesToolStripMenuItem1.Text = "Manage Test Types";
             this.manageTestTypesToolStripMenuItem1.Click += new System.EventHandler(this.manageTestTypesToolStripMenuItem1_Click);
             // 

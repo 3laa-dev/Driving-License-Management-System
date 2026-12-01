@@ -242,5 +242,25 @@ namespace DVLDDataAccessLayer
         }
 
 
+        public static bool HasDriverInterNationalLicense(int DriverID) {
+            using (SqlConnection conn = new SqlConnection(DatabaseSettings.ConnectionString)) {
+                string query = $@"SELECT Found = 1 FROM Licenses  
+                                    INNER JOIN Applications 
+                                    ON Applications.ApplicationID = Licenses.ApplicationID
+                                    INNER JOIN ApplicationTypes 
+                                    ON ApplicationTypes.ApplicationTypeID = Applications.ApplicationTypeID
+                                    WHERE ApplicationTypes.ApplicationTypeID  = 6 AND Licenses.DriverID = @DriverID";
+                using (SqlCommand command = new SqlCommand(query , conn)) {
+                    command.Parameters.AddWithValue("@DriverID" , DriverID);
+                    try {
+                        conn.Open();
+                        object value = command.ExecuteScalar();
+                        return (value != null) ? Convert.ToInt32(value) == 1 : false ;
+                    } catch (Exception ex) { return false; }
+                }
+            }
+        }
+
+
     }
 }

@@ -2,6 +2,7 @@
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
+using System.Configuration;
 using System.Data;
 using System.Drawing;
 using System.Linq;
@@ -14,10 +15,10 @@ namespace DVLD.Applications.International_License_Application
     public partial class frmInternationalLicenseApplication : Form
     {
         clsLicense _License;
-        public frmInternationalLicenseApplication(clsLicense license)
+        public frmInternationalLicenseApplication()
         {
             InitializeComponent();
-            _License = license;
+            
         }
 
         private void frmInternationalLicenseApplication_Load(object sender, EventArgs e)
@@ -27,8 +28,38 @@ namespace DVLD.Applications.International_License_Application
 
         private void button3_Click(object sender, EventArgs e)
         {
-            clsLicense InternationalLicense = new clsLicense();
+            if (ctrlInternalApplicationInfo1.NewApplication.Save())
+                ctrlInternalApplicationInfo1.NewLicense.ApplicationID = ctrlInternalApplicationInfo1.NewApplication.ApplicationID;
+                if (ctrlInternalApplicationInfo1.NewLicense.Save()) {
+                ctrlInternalApplicationInfo1.reload();
+                MessageBox.Show($"License Issued Successfully \n New License ID : {ctrlInternalApplicationInfo1.NewLicense.LicenseID}");
+            }
             
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            int ID;
+            if (!int.TryParse(tbLicenseID.Text, out ID)) {
+                tbLicenseID.Text = "";
+                MessageBox.Show("ID Must Be A Number");
+                return;
+            }
+            clsLicense license = clsLicense.FindByLicenseID(ID);
+            if (license == null) {
+                MessageBox.Show($"License Not Found For ID:{ID}");
+                return;
+            }
+            if (license.LicenseClassID != 3) {
+                MessageBox.Show("License Should To Be 3-Class");
+                lbIssue.Enabled = false;
+                groupBox1.Enabled = false;
+            }
+
+            ctrlDrivingLicenseInfo1.LoadLicense(license);
+            ctrlInternalApplicationInfo1.loadData(license);
+
+
         }
     }
 }

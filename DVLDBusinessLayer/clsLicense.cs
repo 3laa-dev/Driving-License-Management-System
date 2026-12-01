@@ -101,7 +101,7 @@ namespace DVLDBusinessLayer
                 new clsLicense(LicenseID, ApplicationID, DriverID, LicenseClassID, CreatedByUserID, IssueDate, ExpirationDate, Notes, PaidFees, isActive, IssueReason) : null;
         }
         bool _CreateLicense() {
-            this.LicenseClassID = LicensesData.CreateLisences(ApplicationID
+            this.LicenseID = LicensesData.CreateLisences(ApplicationID
            , DriverID
            , LicenseClassID
            , CreatedByUserID
@@ -112,7 +112,7 @@ namespace DVLDBusinessLayer
            , isActive
            , IssueReason);
 
-            return this.LicenseClassID != -1;
+            return this.LicenseID != -1;
         }
 
         public bool Save() {
@@ -130,6 +130,7 @@ namespace DVLDBusinessLayer
                     return false;
             }
         }
-       
+
+        public static bool HasDriverInternationalLicense(int DriverID) => LicensesData.HasDriverInterNationalLicense(DriverID);
     }
 }

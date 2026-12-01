@@ -84,6 +84,44 @@ namespace DVLDBusinessLayer
             return this.ApplicationID != -1;
         }
 
+        public static clsApplication FindByID(int ApplicationID)
+        {
+
+            
+            int ApplicationPersonID = -1;
+            int CreatedByUserID = -1;
+            int ApplicationTypeID = -1;
+            DateTime ApplicationDate = DateTime.Now;
+            byte ApplicationStatus = 0;
+            DateTime LastStatusDate = DateTime.Now;
+            decimal PaidFees = 0;
+           
+
+
+            return (ApplicationsData.GetApplicationByID(
+                      ApplicationID,
+                        ref ApplicationPersonID,
+                        ref CreatedByUserID,
+                        ref ApplicationTypeID,
+                        ref ApplicationDate,
+                        ref ApplicationStatus,
+                        ref LastStatusDate,
+                        ref PaidFees
+                        
+                )) ?
+                new clsApplication
+                (
+                 ApplicationID,
+                 ApplicationPersonID,
+                 CreatedByUserID,
+                 ApplicationTypeID,
+                 ApplicationDate,
+                 ApplicationStatus,
+                 LastStatusDate,
+                 PaidFees
+                 )
+                : null;
+        }
         public virtual bool Save()
         {
             
