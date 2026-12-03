@@ -83,3 +83,5 @@ C:\Users\alaa\source\repos\DVLD_Project\DVLD\obj\Debug\DVLD.Componenets.ctrlDriv
 C:\Users\alaa\source\repos\DVLD_Project\DVLD\obj\Debug\DVLD.Driving_Licenses.frmDrivingLicenseInfo.resources
 C:\Users\alaa\source\repos\DVLD_Project\DVLD\obj\Debug\DVLD.Applications.International_License_Application.frmInternationalLicenseApplication.resources
 C:\Users\alaa\source\repos\DVLD_Project\DVLD\obj\Debug\DVLD.Componenets.ctrlInternalApplicationInfo.resources
+C:\Users\alaa\source\repos\DVLD_Project\DVLD\obj\Debug\DVLD.Applications.frmRenewDrivingLicense.resources
+C:\Users\alaa\source\repos\DVLD_Project\DVLD\obj\Debug\DVLD.Componenets.ctrlRenewLicenseInfo.resources

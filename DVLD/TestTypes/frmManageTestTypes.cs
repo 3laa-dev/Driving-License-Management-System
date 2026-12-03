@@ -42,5 +42,10 @@ namespace DVLD.TestTypes
                 new frmUpdateTestType(TestType, this).ShowDialog();
             }
         }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
     }
 }

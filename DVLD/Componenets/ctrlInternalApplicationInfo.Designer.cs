@@ -325,6 +325,7 @@
             this.Controls.Add(this.label1);
             this.Name = "ctrlInternalApplicationInfo";
             this.Size = new System.Drawing.Size(916, 180);
+            this.Load += new System.EventHandler(this.ctrlInternalApplicationInfo_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox7)).EndInit();

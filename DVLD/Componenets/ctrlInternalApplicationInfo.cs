@@ -68,5 +68,9 @@ namespace DVLD.Componenets
             lbCreatedBy.Text = clsGlobal.CurrentUser.UserName;
         }
 
+        private void ctrlInternalApplicationInfo_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

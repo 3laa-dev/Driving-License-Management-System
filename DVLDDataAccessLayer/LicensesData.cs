@@ -242,16 +242,17 @@ namespace DVLDDataAccessLayer
         }
 
 
-        public static bool HasDriverInterNationalLicense(int DriverID) {
+        public static bool IsInternationalLicenseExistByLocalLicenseID(int LicenseID) {
             using (SqlConnection conn = new SqlConnection(DatabaseSettings.ConnectionString)) {
-                string query = $@"SELECT Found = 1 FROM Licenses  
-                                    INNER JOIN Applications 
-                                    ON Applications.ApplicationID = Licenses.ApplicationID
-                                    INNER JOIN ApplicationTypes 
-                                    ON ApplicationTypes.ApplicationTypeID = Applications.ApplicationTypeID
-                                    WHERE ApplicationTypes.ApplicationTypeID  = 6 AND Licenses.DriverID = @DriverID";
+                string query = $@"SELECT FOUND = 1 FROM Licenses
+                                INNER JOIN Applications
+                                ON Applications.ApplicationID = Licenses.ApplicationID
+                                WHERE Licenses.DriverID = (
+                                SELECT DriverID FROM Licenses 
+                                WHERE LicenseID = @LicenseID
+                                ) AND Applications.ApplicationTypeID   =  6";
                 using (SqlCommand command = new SqlCommand(query , conn)) {
-                    command.Parameters.AddWithValue("@DriverID" , DriverID);
+                    command.Parameters.AddWithValue("@LicenseID", LicenseID);
                     try {
                         conn.Open();
                         object value = command.ExecuteScalar();

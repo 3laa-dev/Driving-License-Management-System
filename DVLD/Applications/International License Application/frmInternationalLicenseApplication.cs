@@ -28,6 +28,7 @@ namespace DVLD.Applications.International_License_Application
 
         private void button3_Click(object sender, EventArgs e)
         {
+            
             if (ctrlInternalApplicationInfo1.NewApplication.Save())
                 ctrlInternalApplicationInfo1.NewLicense.ApplicationID = ctrlInternalApplicationInfo1.NewApplication.ApplicationID;
                 if (ctrlInternalApplicationInfo1.NewLicense.Save()) {
@@ -56,10 +57,21 @@ namespace DVLD.Applications.International_License_Application
                 groupBox1.Enabled = false;
             }
 
-            ctrlDrivingLicenseInfo1.LoadLicense(license);
-            ctrlInternalApplicationInfo1.loadData(license);
+            if (!clsLicense.IsInternationalLicenseExistByLocalLicenseID(ID))
+            {
+                ctrlDrivingLicenseInfo1.LoadLicense(license);
+                ctrlInternalApplicationInfo1.loadData(license);
+            }
+            else {
+                MessageBox.Show("This Driver Already Has International Driving License");
+            }
 
 
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            this.Close();
         }
     }
 }

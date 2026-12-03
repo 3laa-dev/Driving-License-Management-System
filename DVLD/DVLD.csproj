@@ -59,6 +59,12 @@
     <Compile Include="Applications\ApplicationTypes\frmUpdateAplicationType.Designer.cs">
       <DependentUpon>frmUpdateAplicationType.cs</DependentUpon>
     </Compile>
+    <Compile Include="Applications\frmRenewDrivingLicense.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Applications\frmRenewDrivingLicense.Designer.cs">
+      <DependentUpon>frmRenewDrivingLicense.cs</DependentUpon>
+    </Compile>
     <Compile Include="Applications\International License Application\frmInternationalLicenseApplication.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -101,6 +107,12 @@
     </Compile>
     <Compile Include="Componenets\ctrlLocalDrivingLicesnseApplication.Designer.cs">
       <DependentUpon>ctrlLocalDrivingLicesnseApplication.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Componenets\ctrlRenewLicenseInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Componenets\ctrlRenewLicenseInfo.Designer.cs">
+      <DependentUpon>ctrlRenewLicenseInfo.cs</DependentUpon>
     </Compile>
     <Compile Include="Componenets\ctrlUserCard.cs">
       <SubType>UserControl</SubType>
@@ -292,6 +304,9 @@
     <EmbeddedResource Include="Applications\ApplicationTypes\frmUpdateAplicationType.resx">
       <DependentUpon>frmUpdateAplicationType.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Applications\frmRenewDrivingLicense.resx">
+      <DependentUpon>frmRenewDrivingLicense.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Applications\International License Application\frmInternationalLicenseApplication.resx">
       <DependentUpon>frmInternationalLicenseApplication.cs</DependentUpon>
     </EmbeddedResource>
@@ -321,6 +336,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Componenets\ctrlPersonCardWithFilter.resx">
       <DependentUpon>ctrlPersonCardWithFilter.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Componenets\ctrlRenewLicenseInfo.resx">
+      <DependentUpon>ctrlRenewLicenseInfo.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Componenets\ctrlUserCard.resx">
       <DependentUpon>ctrlUserCard.cs</DependentUpon>

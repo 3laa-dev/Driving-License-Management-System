@@ -42,7 +42,6 @@
             this.inProcessToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
             this.localDrivingLicesnseApplicationsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripMenuItem3 = new System.Windows.Forms.ToolStripSeparator();
-            this.inProcessToolStripMenuItem2 = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripMenuItem4 = new System.Windows.Forms.ToolStripSeparator();
             this.inProcessToolStripMenuItem3 = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripMenuItem5 = new System.Windows.Forms.ToolStripSeparator();
@@ -58,6 +57,7 @@
             this.toolStripMenuItem1 = new System.Windows.Forms.ToolStripSeparator();
             this.logAutToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.imageList1 = new System.Windows.Forms.ImageList(this.components);
+            this.renewDrivingLicenseToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.menuStrip1.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -85,7 +85,6 @@
             this.toolStripMenuItem2,
             this.inProcessToolStripMenuItem1,
             this.toolStripMenuItem3,
-            this.inProcessToolStripMenuItem2,
             this.toolStripMenuItem4,
             this.inProcessToolStripMenuItem3,
             this.toolStripMenuItem5,
@@ -103,7 +102,8 @@
             // 
             this.inProcessToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.localDrivingLicenseToolStripMenuItem,
-            this.toolStripMenuItem7});
+            this.toolStripMenuItem7,
+            this.renewDrivingLicenseToolStripMenuItem});
             this.inProcessToolStripMenuItem.Image = ((System.Drawing.Image)(resources.GetObject("inProcessToolStripMenuItem.Image")));
             this.inProcessToolStripMenuItem.Name = "inProcessToolStripMenuItem";
             this.inProcessToolStripMenuItem.Size = new System.Drawing.Size(425, 66);
@@ -118,34 +118,34 @@
             this.internationalDrivingLicenseToolStripMenuItem});
             this.localDrivingLicenseToolStripMenuItem.Image = ((System.Drawing.Image)(resources.GetObject("localDrivingLicenseToolStripMenuItem.Image")));
             this.localDrivingLicenseToolStripMenuItem.Name = "localDrivingLicenseToolStripMenuItem";
-            this.localDrivingLicenseToolStripMenuItem.Size = new System.Drawing.Size(360, 66);
+            this.localDrivingLicenseToolStripMenuItem.Size = new System.Drawing.Size(382, 66);
             this.localDrivingLicenseToolStripMenuItem.Text = "New Driving License";
             // 
             // localDrivingLicenseToolStripMenuItem1
             // 
             this.localDrivingLicenseToolStripMenuItem1.Image = ((System.Drawing.Image)(resources.GetObject("localDrivingLicenseToolStripMenuItem1.Image")));
             this.localDrivingLicenseToolStripMenuItem1.Name = "localDrivingLicenseToolStripMenuItem1";
-            this.localDrivingLicenseToolStripMenuItem1.Size = new System.Drawing.Size(452, 66);
+            this.localDrivingLicenseToolStripMenuItem1.Size = new System.Drawing.Size(412, 36);
             this.localDrivingLicenseToolStripMenuItem1.Text = "Local Driving License";
             this.localDrivingLicenseToolStripMenuItem1.Click += new System.EventHandler(this.localDrivingLicenseToolStripMenuItem1_Click);
             // 
             // toolStripMenuItem8
             // 
             this.toolStripMenuItem8.Name = "toolStripMenuItem8";
-            this.toolStripMenuItem8.Size = new System.Drawing.Size(449, 6);
+            this.toolStripMenuItem8.Size = new System.Drawing.Size(409, 6);
             // 
             // internationalDrivingLicenseToolStripMenuItem
             // 
             this.internationalDrivingLicenseToolStripMenuItem.Image = ((System.Drawing.Image)(resources.GetObject("internationalDrivingLicenseToolStripMenuItem.Image")));
             this.internationalDrivingLicenseToolStripMenuItem.Name = "internationalDrivingLicenseToolStripMenuItem";
-            this.internationalDrivingLicenseToolStripMenuItem.Size = new System.Drawing.Size(452, 66);
+            this.internationalDrivingLicenseToolStripMenuItem.Size = new System.Drawing.Size(412, 36);
             this.internationalDrivingLicenseToolStripMenuItem.Text = "International Driving License";
             this.internationalDrivingLicenseToolStripMenuItem.Click += new System.EventHandler(this.internationalDrivingLicenseToolStripMenuItem_Click);
             // 
             // toolStripMenuItem7
             // 
             this.toolStripMenuItem7.Name = "toolStripMenuItem7";
-            this.toolStripMenuItem7.Size = new System.Drawing.Size(357, 6);
+            this.toolStripMenuItem7.Size = new System.Drawing.Size(379, 6);
             // 
             // toolStripMenuItem2
             // 
@@ -173,12 +173,6 @@
             // 
             this.toolStripMenuItem3.Name = "toolStripMenuItem3";
             this.toolStripMenuItem3.Size = new System.Drawing.Size(422, 6);
-            // 
-            // inProcessToolStripMenuItem2
-            // 
-            this.inProcessToolStripMenuItem2.Name = "inProcessToolStripMenuItem2";
-            this.inProcessToolStripMenuItem2.Size = new System.Drawing.Size(425, 66);
-            this.inProcessToolStripMenuItem2.Text = "In Process";
             // 
             // toolStripMenuItem4
             // 
@@ -409,6 +403,14 @@
             this.imageList1.Images.SetKeyName(113, "Written Test 32.png");
             this.imageList1.Images.SetKeyName(114, "Written Test 512.png");
             // 
+            // renewDrivingLicenseToolStripMenuItem
+            // 
+            this.renewDrivingLicenseToolStripMenuItem.Image = ((System.Drawing.Image)(resources.GetObject("renewDrivingLicenseToolStripMenuItem.Image")));
+            this.renewDrivingLicenseToolStripMenuItem.Name = "renewDrivingLicenseToolStripMenuItem";
+            this.renewDrivingLicenseToolStripMenuItem.Size = new System.Drawing.Size(382, 66);
+            this.renewDrivingLicenseToolStripMenuItem.Text = "Renew Driving License";
+            this.renewDrivingLicenseToolStripMenuItem.Click += new System.EventHandler(this.renewDrivingLicenseToolStripMenuItem_Click);
+            // 
             // frmHomePage
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(51F, 97F);
@@ -447,7 +449,6 @@
         private System.Windows.Forms.ToolStripSeparator toolStripMenuItem2;
         private System.Windows.Forms.ToolStripMenuItem inProcessToolStripMenuItem1;
         private System.Windows.Forms.ToolStripSeparator toolStripMenuItem3;
-        private System.Windows.Forms.ToolStripMenuItem inProcessToolStripMenuItem2;
         private System.Windows.Forms.ToolStripSeparator toolStripMenuItem4;
         private System.Windows.Forms.ToolStripMenuItem inProcessToolStripMenuItem3;
         private System.Windows.Forms.ToolStripSeparator toolStripMenuItem5;
@@ -460,6 +461,7 @@
         private System.Windows.Forms.ToolStripMenuItem internationalDrivingLicenseToolStripMenuItem;
         private System.Windows.Forms.ToolStripSeparator toolStripMenuItem7;
         private System.Windows.Forms.ToolStripMenuItem localDrivingLicesnseApplicationsToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem renewDrivingLicenseToolStripMenuItem;
     }
 }
 

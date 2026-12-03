@@ -54,6 +54,9 @@ namespace DVLDBusinessLayer
             this.isActive = isActive;
             IssueReason = issueReason;
         }
+        public bool isExpired() { 
+            return  DateTime.Now > this.ExpirationDate;
+        }
 
 
         public static clsLicense FindByLicenseID(int LicenseID) {
@@ -131,6 +134,6 @@ namespace DVLDBusinessLayer
             }
         }
 
-        public static bool HasDriverInternationalLicense(int DriverID) => LicensesData.HasDriverInterNationalLicense(DriverID);
+        public static bool IsInternationalLicenseExistByLocalLicenseID(int LicenseID) => LicensesData.IsInternationalLicenseExistByLocalLicenseID(LicenseID);
     }
 }

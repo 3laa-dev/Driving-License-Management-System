@@ -84,7 +84,7 @@ namespace DVLDDataAccessLayer
             SqlConnection conn = new SqlConnection(DatabaseSettings.ConnectionString);
 
             string query = @"SELECT * FROM TestTypes
-                                WHERE TestTypeID = @ID";
+                                WHERE TestTypeID = @TestTypeID";
 
             SqlCommand sqlCommand = new SqlCommand(query, conn);
             sqlCommand.Parameters.AddWithValue("@TestTypeID", ID);
@@ -92,12 +92,11 @@ namespace DVLDDataAccessLayer
             try
             {
                 conn.Open();
-
                 SqlDataReader reader = sqlCommand.ExecuteReader();
                 if (reader.Read())
                 {
                     TestTypeTitle = reader["TestTypeTitle"].ToString();
-                    TestDescription = reader["Description"].ToString();
+                    TestDescription = reader["TestDescription"].ToString();
                     TestFees = (decimal)reader["TestFees"];
                     isFound = true;
                 }

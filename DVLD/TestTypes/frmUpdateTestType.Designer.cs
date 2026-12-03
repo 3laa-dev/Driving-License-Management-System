@@ -58,6 +58,7 @@
             this.button2.TabIndex = 53;
             this.button2.Text = "Close";
             this.button2.UseVisualStyleBackColor = true;
+            this.button2.Click += new System.EventHandler(this.button2_Click);
             // 
             // button1
             // 
@@ -184,7 +185,7 @@
             this.tbDescription.Size = new System.Drawing.Size(316, 104);
             this.tbDescription.TabIndex = 56;
             // 
-            // UpdateTestType
+            // frmUpdateTestType
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -204,7 +205,8 @@
             this.Controls.Add(this.label3);
             this.Controls.Add(this.label1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.SizableToolWindow;
-            this.Name = "UpdateTestType";
+            this.Name = "frmUpdateTestType";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             this.Text = "UpdateTestType";
             this.Load += new System.EventHandler(this.UpdateTestType_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
