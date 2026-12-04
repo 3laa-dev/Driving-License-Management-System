@@ -83,12 +83,24 @@
     <Compile Include="Applications\NewApplication\frmNewDrivingLicese.Designer.cs">
       <DependentUpon>frmNewDrivingLicese.cs</DependentUpon>
     </Compile>
+    <Compile Include="Applications\Replacement for damaged or loss license\frmReplacemintForDamagedOrLossLicense.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Applications\Replacement for damaged or loss license\frmReplacemintForDamagedOrLossLicense.Designer.cs">
+      <DependentUpon>frmReplacemintForDamagedOrLossLicense.cs</DependentUpon>
+    </Compile>
     <Compile Include="Auth\clsGlobal.cs" />
     <Compile Include="Componenets\ctrlApplicationInfo.cs">
       <SubType>UserControl</SubType>
     </Compile>
     <Compile Include="Componenets\ctrlApplicationInfo.Designer.cs">
       <DependentUpon>ctrlApplicationInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Componenets\ctrlApplicationInfoForLicenseReplacement.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Componenets\ctrlApplicationInfoForLicenseReplacement.Designer.cs">
+      <DependentUpon>ctrlApplicationInfoForLicenseReplacement.cs</DependentUpon>
     </Compile>
     <Compile Include="Componenets\ctrlDrivingLicenseInfo.cs">
       <SubType>UserControl</SubType>
@@ -316,11 +328,17 @@
     <EmbeddedResource Include="Applications\NewApplication\frmNewDrivingLicese.resx">
       <DependentUpon>frmNewDrivingLicese.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Applications\Replacement for damaged or loss license\frmReplacemintForDamagedOrLossLicense.resx">
+      <DependentUpon>frmReplacemintForDamagedOrLossLicense.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Componenets\ctrlAddNewUpdatePerson.resx">
       <DependentUpon>ctrlAddNewUpdatePerson.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Componenets\ctrlApplicationInfo.resx">
       <DependentUpon>ctrlApplicationInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Componenets\ctrlApplicationInfoForLicenseReplacement.resx">
+      <DependentUpon>ctrlApplicationInfoForLicenseReplacement.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Componenets\ctrlDrivingLicenseInfo.resx">
       <DependentUpon>ctrlDrivingLicenseInfo.cs</DependentUpon>

@@ -19,6 +19,7 @@ namespace DVLD.Applications
             InitializeComponent();
         }
         bool _isExpired;
+        clsLicense _License;
         private void button1_Click(object sender, EventArgs e)
         {
             
@@ -29,20 +30,23 @@ namespace DVLD.Applications
                 MessageBox.Show("ID Must Be A Number");
                 return;
             }
-            clsLicense license = clsLicense.FindByLicenseID(ID);
-            if (license == null)
+            
+            
+            
+            _License= clsLicense.FindByLicenseID(ID);
+            if (_License == null)
             {
                 MessageBox.Show($"License Not Found For ID:{ID}");
                 return;
             }
-            if (license.isExpired()) {
+            if (!_License.isExpired()) {
                 MessageBox.Show($"You Cant Renew This License Becouse it unexpired");
                 lbIssue.Enabled = false;
-                _isExpired = true;
+                
             }
-
-            ctrlDrivingLicenseInfo1.LoadLicense(license);
-            ctrlRenewLicenseInfo1.loadData(license);
+            _isExpired = _License.isExpired();
+            ctrlDrivingLicenseInfo1.LoadLicense(_License);
+            ctrlRenewLicenseInfo1.loadData(_License);
             
 
             
@@ -60,6 +64,8 @@ namespace DVLD.Applications
                 ctrlRenewLicenseInfo1.refreshData();
                 MessageBox.Show($"License Renewed Successfully \n New License ID : {ctrlRenewLicenseInfo1.NewLicense.LicenseID}");
             }
+            _License.isActive = false;
+            _License.Save();
         }
 
         private void button2_Click(object sender, EventArgs e)

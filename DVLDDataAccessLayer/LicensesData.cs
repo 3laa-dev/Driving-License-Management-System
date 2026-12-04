@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.ComponentModel;
 using System.Data;
 using System.Data.SqlClient;
 using System.Linq;
@@ -78,6 +79,71 @@ namespace DVLDDataAccessLayer
                     }
                     
                     }   
+            }
+        }
+
+        public static bool UpdateLicenese(
+                                        int LicenseID
+                                       , int ApplicationID
+                                       , int DriverID
+                                       , int LicenseClassID
+                                       , int CreatedByUserID
+                                       , DateTime IssueDate
+                                       , DateTime ExpirationDate
+                                       , string Notes
+                                       , decimal PaidFees
+                                       , bool isActive
+                                       , byte IssueReason)
+        {
+            using (SqlConnection conn = new SqlConnection(DatabaseSettings.ConnectionString))
+            {
+                string query = $@"UPDATE Licenses
+                                  SET ApplicationID = @ApplicationID
+                                     ,DriverID = @DriverID
+                                     ,LicenseClassID = @LicenseClassID
+                                     ,CreatedByUserID = @CreatedByUserID
+                                     ,IssueDate = @IssueDate
+                                     ,ExpirationDate = @ExpirationDate
+                                     ,Notes = @Notes
+                                     ,PaidFees = @PaidFees
+                                     ,isActive = @isActive
+                                     ,IssueReason = @IssueReason
+                                WHERE LicenseID = @LicenseID";
+
+                using (SqlCommand command = new SqlCommand(query, conn))
+                {
+                    try
+                    {
+                        conn.Open();
+
+                        command.Parameters.AddWithValue("@LicenseID", LicenseID);
+                        command.Parameters.AddWithValue("@ApplicationID", ApplicationID);
+                        command.Parameters.AddWithValue("@DriverID", DriverID);
+                        command.Parameters.AddWithValue("@LicenseClassID", LicenseClassID);
+                        command.Parameters.AddWithValue("@CreatedByUserID", CreatedByUserID);
+                        command.Parameters.AddWithValue("@IssueDate", IssueDate);
+                        command.Parameters.AddWithValue("@ExpirationDate", ExpirationDate);
+                        if (String.IsNullOrEmpty(Notes))
+                        {
+                            command.Parameters.AddWithValue("@Notes", DBNull.Value);
+                        }
+                        else
+                        {
+                            command.Parameters.AddWithValue("@Notes", Notes);
+                        }
+                        command.Parameters.AddWithValue("@PaidFees", PaidFees);
+                        command.Parameters.AddWithValue("@isActive", isActive);
+                        command.Parameters.AddWithValue("@IssueReason", IssueReason);
+
+                        int effected = command.ExecuteNonQuery();
+                        return (effected > 0) ;
+                    }
+                    catch (Exception ex)
+                    {
+                        return false;
+                    }
+
+                }
             }
         }
 

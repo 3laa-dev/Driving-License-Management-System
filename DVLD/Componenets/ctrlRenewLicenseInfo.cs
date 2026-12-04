@@ -46,6 +46,7 @@ namespace DVLD.Componenets
             NewLicense.LicenseClassID = license.LicenseClassID;
             NewLicense.IssueReason = 2;
             NewLicense.isActive = true;
+            NewLicense.PaidFees = lClass.ClassFees;
           
 
             lbApplicationDate.Text = NewApplication.ApplicationDate.ToString();

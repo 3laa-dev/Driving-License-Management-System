@@ -59,6 +59,8 @@ namespace DVLDBusinessLayer
         }
 
 
+        
+
         public static clsLicense FindByLicenseID(int LicenseID) {
             int ApplicationID = -1;
             int DriverID = -1;
@@ -118,6 +120,20 @@ namespace DVLDBusinessLayer
             return this.LicenseID != -1;
         }
 
+        bool _UpdateLicense() { 
+            return LicensesData.UpdateLicenese(
+            LicenseID
+            ,ApplicationID
+           , DriverID
+           , LicenseClassID
+           , CreatedByUserID
+           , IssueDate
+           , ExpirationDate
+           , Notes
+           , PaidFees
+           , isActive
+           , IssueReason);    
+        }
         public bool Save() {
             switch (this.Mode)
             {
@@ -128,11 +144,12 @@ namespace DVLDBusinessLayer
                     }
                     return false;
                 case enMode.Update:
-                    return false;
+                    return _UpdateLicense();
                 default:
                     return false;
             }
         }
+        
 
         public static bool IsInternationalLicenseExistByLocalLicenseID(int LicenseID) => LicensesData.IsInternationalLicenseExistByLocalLicenseID(LicenseID);
     }

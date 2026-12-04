@@ -3,6 +3,7 @@ using DVLD.Applications.ApplicationTypes;
 using DVLD.Applications.International_License_Application;
 using DVLD.Applications.ManageLocalDrivinigLicseneApplication;
 using DVLD.Applications.NewApplication;
+using DVLD.Applications.Replacement_for_damaged_or_loss_license;
 using DVLD.Auth;
 using DVLD.Driving_Licenses;
 using DVLD.TestTypes;
@@ -116,6 +117,11 @@ namespace DVLD
         private void renewDrivingLicenseToolStripMenuItem_Click(object sender, EventArgs e)
         {
             new frmRenewDrivingLicense().ShowDialog();
+        }
+
+        private void replaceDrivingLicenseForLostOrDamageToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            new frmReplacemintForDamagedOrLossLicense().ShowDialog();   
         }
     }
 }

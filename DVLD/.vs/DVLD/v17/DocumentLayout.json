@@ -3,47 +3,50 @@
   "WorkspaceRootPath": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\componenets\\ctrlrenewlicenseinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:componenets\\ctrlrenewlicenseinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{88CEB1E4-11BA-4B70-83EE-064EE7E1E6AB}|..\\DVLDBusinessLayer\\DVLDBusinessLayer.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvldbusinesslayer\\clslicense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\applications\\frmrenewdrivinglicense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:applications\\frmrenewdrivinglicense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\applications\\replacement for damaged or loss license\\frmreplacemintfordamagedorlosslicense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:applications\\replacement for damaged or loss license\\frmreplacemintfordamagedorlosslicense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\applications\\international license application\\frminternationallicenseapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:applications\\international license application\\frminternationallicenseapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\componenets\\ctrlapplicationinfoforlicensereplacement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:componenets\\ctrlapplicationinfoforlicensereplacement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\applications\\international license application\\frminternationallicenseapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:applications\\international license application\\frminternationallicenseapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\home\\frmhomepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:home\\frmhomepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\home\\frmhomepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:home\\frmhomepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\applications\\frmrenewdrivinglicense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:applications\\frmrenewdrivinglicense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\componenets\\ctrlapplicationinfoforlicensereplacement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:componenets\\ctrlapplicationinfoforlicensereplacement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\componenets\\ctrlrenewlicenseinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:componenets\\ctrlrenewlicenseinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\componenets\\ctrlinternalapplicationinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:componenets\\ctrlinternalapplicationinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\applications\\frmrenewdrivinglicense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:applications\\frmrenewdrivinglicense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{88CEB1E4-11BA-4B70-83EE-064EE7E1E6AB}|..\\DVLDBusinessLayer\\DVLDBusinessLayer.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvldbusinesslayer\\clslicense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\applications\\frmrenewdrivinglicense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:applications\\frmrenewdrivinglicense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\componenets\\ctrlinternalapplicationinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:componenets\\ctrlinternalapplicationinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{095773CD-7B64-4E0C-A033-9217578A167B}|..\\DVLDDataAccessLayer\\DVLDDataAccessLayer.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvlddataaccesslayer\\licensesdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\applications\\replacement for damaged or loss license\\frmreplacemintfordamagedorlosslicense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:applications\\replacement for damaged or loss license\\frmreplacemintfordamagedorlosslicense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\componenets\\ctrlrenewlicenseinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:componenets\\ctrlrenewlicenseinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\home\\frmhomepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:home\\frmhomepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|c:\\users\\alaa\\source\\repos\\dvld_project\\dvld\\home\\frmhomepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDCC42A1-72BE-4BF9-8C77-69767C720894}|DVLD.csproj|solutionrelative:home\\frmhomepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -53,7 +56,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 10,
+          "SelectedChildIndex": 14,
           "Children": [
             {
               "$type": "Bookmark",
@@ -69,117 +72,16 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "frmHomePage.cs",
-              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Home\\frmHomePage.cs",
-              "RelativeDocumentMoniker": "Home\\frmHomePage.cs",
-              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Home\\frmHomePage.cs",
-              "RelativeToolTip": "Home\\frmHomePage.cs",
-              "ViewState": "AgIAAGsAAAAAAAAAAADgv3UAAAA2AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T17:37:08.255Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "clsLicense.cs",
-              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLDBusinessLayer\\clsLicense.cs",
-              "RelativeDocumentMoniker": "..\\DVLDBusinessLayer\\clsLicense.cs",
-              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLDBusinessLayer\\clsLicense.cs",
-              "RelativeToolTip": "..\\DVLDBusinessLayer\\clsLicense.cs",
-              "ViewState": "AgIAACsAAAAAAAAAAAAnwDkAAAA3AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T17:30:12.203Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "frmInternationalLicenseApplication.cs",
-              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Applications\\International License Application\\frmInternationalLicenseApplication.cs",
-              "RelativeDocumentMoniker": "Applications\\International License Application\\frmInternationalLicenseApplication.cs",
-              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Applications\\International License Application\\frmInternationalLicenseApplication.cs",
-              "RelativeToolTip": "Applications\\International License Application\\frmInternationalLicenseApplication.cs",
-              "ViewState": "AgIAADoAAAAAAAAAAAAEwB4AAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T17:27:10.848Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "frmInternationalLicenseApplication.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Applications\\International License Application\\frmInternationalLicenseApplication.cs",
-              "RelativeDocumentMoniker": "Applications\\International License Application\\frmInternationalLicenseApplication.cs",
-              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Applications\\International License Application\\frmInternationalLicenseApplication.cs [Design]",
-              "RelativeToolTip": "Applications\\International License Application\\frmInternationalLicenseApplication.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T17:27:07.155Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "frmRenewDrivingLicense.cs",
-              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Applications\\frmRenewDrivingLicense.cs",
-              "RelativeDocumentMoniker": "Applications\\frmRenewDrivingLicense.cs",
-              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Applications\\frmRenewDrivingLicense.cs",
-              "RelativeToolTip": "Applications\\frmRenewDrivingLicense.cs",
-              "ViewState": "AgIAACAAAAAAAAAAAAAvwCwAAAA0AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T17:26:14.91Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "ctrlInternalApplicationInfo.cs",
-              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Componenets\\ctrlInternalApplicationInfo.cs",
-              "RelativeDocumentMoniker": "Componenets\\ctrlInternalApplicationInfo.cs",
-              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Componenets\\ctrlInternalApplicationInfo.cs",
-              "RelativeToolTip": "Componenets\\ctrlInternalApplicationInfo.cs",
-              "ViewState": "AgIAADEAAAAAAAAAAAAhwEMAAAA+AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T16:53:17.141Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "ctrlInternalApplicationInfo.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Componenets\\ctrlInternalApplicationInfo.cs",
-              "RelativeDocumentMoniker": "Componenets\\ctrlInternalApplicationInfo.cs",
-              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Componenets\\ctrlInternalApplicationInfo.cs [Design]",
-              "RelativeToolTip": "Componenets\\ctrlInternalApplicationInfo.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T16:53:15.724Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "ctrlRenewLicenseInfo.cs",
-              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Componenets\\ctrlRenewLicenseInfo.cs",
-              "RelativeDocumentMoniker": "Componenets\\ctrlRenewLicenseInfo.cs",
-              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Componenets\\ctrlRenewLicenseInfo.cs*",
-              "RelativeToolTip": "Componenets\\ctrlRenewLicenseInfo.cs*",
-              "ViewState": "AgIAABcAAAAAAAAAAAASwBwAAAAyAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T16:47:54.68Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "ctrlRenewLicenseInfo.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Componenets\\ctrlRenewLicenseInfo.cs",
-              "RelativeDocumentMoniker": "Componenets\\ctrlRenewLicenseInfo.cs",
-              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Componenets\\ctrlRenewLicenseInfo.cs [Design]*",
-              "RelativeToolTip": "Componenets\\ctrlRenewLicenseInfo.cs [Design]*",
+              "Title": "LicensesData.cs",
+              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLDDataAccessLayer\\LicensesData.cs",
+              "RelativeDocumentMoniker": "..\\DVLDDataAccessLayer\\LicensesData.cs",
+              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLDDataAccessLayer\\LicensesData.cs",
+              "RelativeToolTip": "..\\DVLDDataAccessLayer\\LicensesData.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAqwI4AAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T16:42:04.57Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2026-12-04T19:28:05.732Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -190,20 +92,134 @@
               "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Applications\\frmRenewDrivingLicense.cs [Design]",
               "RelativeToolTip": "Applications\\frmRenewDrivingLicense.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T16:39:25.739Z",
+              "WhenOpened": "2026-12-04T19:13:59.998Z",
               "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 1,
+              "Title": "frmReplacemintForDamagedOrLossLicense.cs",
+              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Applications\\Replacement for damaged or loss license\\frmReplacemintForDamagedOrLossLicense.cs",
+              "RelativeDocumentMoniker": "Applications\\Replacement for damaged or loss license\\frmReplacemintForDamagedOrLossLicense.cs",
+              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Applications\\Replacement for damaged or loss license\\frmReplacemintForDamagedOrLossLicense.cs",
+              "RelativeToolTip": "Applications\\Replacement for damaged or loss license\\frmReplacemintForDamagedOrLossLicense.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAIA1wDAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T19:10:12.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmHomePage.cs",
+              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Home\\frmHomePage.cs",
+              "RelativeDocumentMoniker": "Home\\frmHomePage.cs",
+              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Home\\frmHomePage.cs",
+              "RelativeToolTip": "Home\\frmHomePage.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAawHsAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T18:57:15.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "frmHomePage.cs [Design]",
               "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Home\\frmHomePage.cs",
               "RelativeDocumentMoniker": "Home\\frmHomePage.cs",
               "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Home\\frmHomePage.cs [Design]",
               "RelativeToolTip": "Home\\frmHomePage.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T16:37:34.413Z",
+              "WhenOpened": "2026-12-04T18:56:10.335Z",
               "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmRenewDrivingLicense.cs",
+              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Applications\\frmRenewDrivingLicense.cs",
+              "RelativeDocumentMoniker": "Applications\\frmRenewDrivingLicense.cs",
+              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Applications\\frmRenewDrivingLicense.cs",
+              "RelativeToolTip": "Applications\\frmRenewDrivingLicense.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAASwDsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T18:50:13.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmReplacemintForDamagedOrLossLicense.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Applications\\Replacement for damaged or loss license\\frmReplacemintForDamagedOrLossLicense.cs",
+              "RelativeDocumentMoniker": "Applications\\Replacement for damaged or loss license\\frmReplacemintForDamagedOrLossLicense.cs",
+              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Applications\\Replacement for damaged or loss license\\frmReplacemintForDamagedOrLossLicense.cs [Design]",
+              "RelativeToolTip": "Applications\\Replacement for damaged or loss license\\frmReplacemintForDamagedOrLossLicense.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T18:38:13.534Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ctrlRenewLicenseInfo.cs",
+              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Componenets\\ctrlRenewLicenseInfo.cs",
+              "RelativeDocumentMoniker": "Componenets\\ctrlRenewLicenseInfo.cs",
+              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Componenets\\ctrlRenewLicenseInfo.cs",
+              "RelativeToolTip": "Componenets\\ctrlRenewLicenseInfo.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAIAwwD8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T18:31:45.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ctrlApplicationInfoForLicenseReplacement.cs",
+              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Componenets\\ctrlApplicationInfoForLicenseReplacement.cs",
+              "RelativeDocumentMoniker": "Componenets\\ctrlApplicationInfoForLicenseReplacement.cs",
+              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Componenets\\ctrlApplicationInfoForLicenseReplacement.cs",
+              "RelativeToolTip": "Componenets\\ctrlApplicationInfoForLicenseReplacement.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAmwD8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T18:31:09.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ctrlApplicationInfoForLicenseReplacement.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Componenets\\ctrlApplicationInfoForLicenseReplacement.cs",
+              "RelativeDocumentMoniker": "Componenets\\ctrlApplicationInfoForLicenseReplacement.cs",
+              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Componenets\\ctrlApplicationInfoForLicenseReplacement.cs [Design]",
+              "RelativeToolTip": "Componenets\\ctrlApplicationInfoForLicenseReplacement.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T18:29:10.472Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ctrlRenewLicenseInfo.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Componenets\\ctrlRenewLicenseInfo.cs",
+              "RelativeDocumentMoniker": "Componenets\\ctrlRenewLicenseInfo.cs",
+              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLD\\Componenets\\ctrlRenewLicenseInfo.cs [Design]",
+              "RelativeToolTip": "Componenets\\ctrlRenewLicenseInfo.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T18:29:26.429Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "clsLicense.cs",
+              "DocumentMoniker": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLDBusinessLayer\\clsLicense.cs",
+              "RelativeDocumentMoniker": "..\\DVLDBusinessLayer\\clsLicense.cs",
+              "ToolTip": "C:\\Users\\alaa\\source\\repos\\DVLD_Project\\DVLDBusinessLayer\\clsLicense.cs*",
+              "RelativeToolTip": "..\\DVLDBusinessLayer\\clsLicense.cs*",
+              "ViewState": "AgIAAIgAAAAAAAAAAIA7wJIAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T18:27:41.935Z",
+              "EditorCaption": ""
             }
           ]
         }

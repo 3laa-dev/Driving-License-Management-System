@@ -111,7 +111,7 @@
             this.button2.Font = new System.Drawing.Font("Tahoma", 11F);
             this.button2.Image = ((System.Drawing.Image)(resources.GetObject("button2.Image")));
             this.button2.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.button2.Location = new System.Drawing.Point(736, 814);
+            this.button2.Location = new System.Drawing.Point(610, 812);
             this.button2.Name = "button2";
             this.button2.Size = new System.Drawing.Size(139, 36);
             this.button2.TabIndex = 147;
@@ -124,7 +124,7 @@
             this.lbIssue.Font = new System.Drawing.Font("Tahoma", 11F);
             this.lbIssue.Image = ((System.Drawing.Image)(resources.GetObject("lbIssue.Image")));
             this.lbIssue.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lbIssue.Location = new System.Drawing.Point(893, 814);
+            this.lbIssue.Location = new System.Drawing.Point(767, 812);
             this.lbIssue.Name = "lbIssue";
             this.lbIssue.Size = new System.Drawing.Size(139, 36);
             this.lbIssue.TabIndex = 146;
@@ -136,7 +136,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1060, 862);
+            this.ClientSize = new System.Drawing.Size(919, 862);
             this.Controls.Add(this.button2);
             this.Controls.Add(this.lbIssue);
             this.Controls.Add(this.groupBox2);

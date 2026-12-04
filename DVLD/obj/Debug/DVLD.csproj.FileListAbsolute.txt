@@ -85,3 +85,5 @@ C:\Users\alaa\source\repos\DVLD_Project\DVLD\obj\Debug\DVLD.Applications.Interna
 C:\Users\alaa\source\repos\DVLD_Project\DVLD\obj\Debug\DVLD.Componenets.ctrlInternalApplicationInfo.resources
 C:\Users\alaa\source\repos\DVLD_Project\DVLD\obj\Debug\DVLD.Applications.frmRenewDrivingLicense.resources
 C:\Users\alaa\source\repos\DVLD_Project\DVLD\obj\Debug\DVLD.Componenets.ctrlRenewLicenseInfo.resources
+C:\Users\alaa\source\repos\DVLD_Project\DVLD\obj\Debug\DVLD.Componenets.ctrlApplicationInfoForLicenseReplacement.resources
+C:\Users\alaa\source\repos\DVLD_Project\DVLD\obj\Debug\DVLD.Applications.Replacement_for_damaged_or_loss_license.frmReplacemintForDamagedOrLossLicense.resources
